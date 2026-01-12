@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapas - Estradas Vicinais SP</title>
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo">🛣️ Estradas Vicinais SP</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="objetivos.html">Objetivos</a></li>
+                <li><a href="dados.html">Dados</a></li>
+                <li><a href="metodologia.html">Metodologia</a></li>
+                <li><a href="resultados.html">Resultados</a></li>
+                <li><a href="conclusao.html">Conclusão</a></li>
+                <li><a href="mapas.html">Mapas</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>Mapas Interativos</h1>
+        <p class="subtitle">Visualizações cartográficas da rede vicinal</p>
+    </header>
+
+    <div class="container">
+        <section>
+            <p style="font-size: 1.1rem; margin-bottom: 2rem;">
+                Esta seção apresenta mapas interativos das estradas vicinais paulistas. 
+                Clique nos mapas abaixo para abri-los em tela cheia e explorar a rede viária em detalhes.
+            </p>
+        </section>
+
+        <!-- MAPA 1: VISÃO GERAL -->
+        <section class="question-section">
+            <h2>🗺️ Mapa 1: Visão Geral da Rede Vicinal</h2>
+            <p class="question-subtitle">Distribuição espacial das estradas vicinais no Estado de São Paulo</p>
+
+            <div class="map-container">
+                <iframe src="mapas/mapa_geral.html"></iframe>
+            </div>
+            <a href="mapas/mapa_geral.html" target="_blank" class="map-link">🔍 Abrir mapa em tela cheia</a>
+
+            <div class="tip">
+                <strong>💡 Como usar:</strong> Use o scroll do mouse para zoom e arraste para navegar pelo mapa. 
+                O mapa mostra uma amostra de 5.000 vicinais distribuídas pelo estado (visualização simplificada 
+                para melhor performance).
+            </div>
+
+            <div class="stats-summary" style="grid-template-columns: repeat(3, 1fr);">
+                <div class="stat-item">
+                    <div class="stat-value">168.667</div>
+                    <div class="stat-text">segmentos mapeados</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">213.165</div>
+                    <div class="stat-text">km de extensão</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">644</div>
+                    <div class="stat-text">municípios cobertos</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MAPA 2: TOP 10 MUNICÍPIOS -->
+        <section class="question-section">
+            <h2>🏆 Mapa 2: Top 10 Municípios</h2>
+            <p class="question-subtitle">Municípios com maior extensão de estradas vicinais</p>
+
+            <div class="map-container">
+                <iframe src="mapas/mapa_top10.html"></iframe>
+            </div>
+            <a href="mapas/mapa_top10.html" target="_blank" class="map-link">🔍 Abrir mapa em tela cheia</a>
+
+            <div class="tip">
+                <strong>💡 Como usar:</strong> Clique nos marcadores circulares para ver informações detalhadas 
+                sobre cada município (número de segmentos e extensão total).
+            </div>
+
+            <h3>🏅 Ranking Top 10</h3>
+            <table style="width: 100%; border-collapse: collapse; margin: 2rem 0;">
+                <thead style="background-color: var(--primary-color); color: white;">
+                    <tr>
+                        <th style="padding: 1rem; text-align: left;">#</th>
+                        <th style="padding: 1rem; text-align: left;">Município</th>
+                        <th style="padding: 1rem; text-align: right;">Segmentos</th>
+                        <th style="padding: 1rem; text-align: right;">Extensão (km)</th>
+                    </tr>
+                </thead>
+                <tbody style="background-color: white;" id="topMunicipiosTable">
+                    <tr><td colspan="4" style="padding: 1rem; text-align: center;">Carregando dados...</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- INFORMAÇÕES ADICIONAIS -->
+        <section>
+            <h2>📍 Sobre os Mapas</h2>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="icon">🗺️</div>
+                    <h3>Base Cartográfica</h3>
+                    <p>Mapas utilizam OpenStreetMap como base, com camadas de vicinais sobrepostas.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">🎨</div>
+                    <h3>Cores e Simbologia</h3>
+                    <p>Vicinais em verde, marcadores em verde escuro. Intensidade indica concentração.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">⚡</div>
+                    <h3>Performance</h3>
+                    <p>Mapas otimizados para web. Grandes volumes de dados usam amostragem.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">📱</div>
+                    <h3>Responsividade</h3>
+                    <p>Mapas funcionam em desktop, tablet e smartphone com controles touch.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>🔧 Recursos dos Mapas</h2>
+            <ul style="margin: 1rem 0 2rem 2rem; line-height: 2;">
+                <li><strong>Zoom:</strong> Use a roda do mouse ou botões +/- para aproximar/afastar</li>
+                <li><strong>Navegação:</strong> Clique e arraste para mover o mapa</li>
+                <li><strong>Popup:</strong> Clique em marcadores para ver informações detalhadas</li>
+                <li><strong>Tela cheia:</strong> Use o link "Abrir em tela cheia" para melhor visualização</li>
+                <li><strong>Camadas:</strong> Alguns mapas permitem alternar entre diferentes visualizações</li>
+            </ul>
+        </section>
+
+        <section class="question-section">
+            <h2>💾 Download de Dados</h2>
+            <p>
+                Os dados completos das estradas vicinais estão disponíveis para download em formato aberto:
+            </p>
+
+            <div class="alert alert-info">
+                <h4>📦 Arquivo GeoPackage</h4>
+                <p><strong>Formato:</strong> .gpkg (GeoPackage - formato geoespacial padrão OGC)</p>
+                <p><strong>Conteúdo:</strong> Geometria vetorial + atributos de todas as 168.667 vicinais</p>
+                <p><strong>Tamanho:</strong> ~50 MB compactado</p>
+                <p><strong>Localização:</strong> <code>resultados/vicinais_filtrado_tipo.gpkg</code></p>
+            </div>
+
+            <div class="tip">
+                <strong>💡 Como usar:</strong> O arquivo GeoPackage pode ser aberto em softwares GIS como 
+                QGIS (gratuito), ArcGIS, ou bibliotecas Python (GeoPandas, Fiona). Também pode ser convertido 
+                para outros formatos (Shapefile, GeoJSON, KML) usando GDAL/OGR.
+            </div>
+        </section>
+
+        <div class="nav-buttons">
+            <a href="conclusao.html">← Conclusão</a>
+            <a href="index.html">Início →</a>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p><strong>Estradas Vicinais SP</strong> — Uma análise exploratória</p>
+            <p>Dados: OpenStreetMap, DER-SP, IBGE | Desenvolvido com Python, GeoPandas, Folium e Chart.js</p>
+            <p style="margin-top: 1rem; font-size: 0.9rem;">📊 Seção 07 - Mapas</p>
+        </div>
+    </footer>
+
+    <!-- SCRIPT PARA CARREGAR TOP 10 -->
+    <script>
+        // Dados embedados (evita problemas de CORS com file://)
+        const statsData = {
+            "top_municipios": [
+                {"municipio": "Boa Esperança do Sul", "segmentos": 2308, "extensao_km": 2641.16},
+                {"municipio": "Ipuã", "segmentos": 2296, "extensao_km": 2512.63},
+                {"municipio": "Pirassununga", "segmentos": 2341, "extensao_km": 1962.65},
+                {"municipio": "São Joaquim da Barra", "segmentos": 1639, "extensao_km": 1952.09},
+                {"municipio": "Araraquara", "segmentos": 1231, "extensao_km": 1861.83},
+                {"municipio": "Capão Bonito", "segmentos": 2280, "extensao_km": 1734.95},
+                {"municipio": "Piracicaba", "segmentos": 1734, "extensao_km": 1575.31},
+                {"municipio": "Catanduva", "segmentos": 1638, "extensao_km": 1541.76},
+                {"municipio": "Ituverava", "segmentos": 1186, "extensao_km": 1366.37},
+                {"municipio": "Buri", "segmentos": 1325, "extensao_km": 1347.84}
+            ]
+        };
+
+        const tbody = document.getElementById('topMunicipiosTable');
+        
+        statsData.top_municipios.slice(0, 10).forEach((mun, index) => {
+                    const tr = document.createElement('tr');
+                    tr.style.borderBottom = '1px solid var(--border-color)';
+                    tr.innerHTML = `
+                        <td style="padding: 0.8rem; font-weight: bold;">${index + 1}</td>
+                        <td style="padding: 0.8rem;">${mun.municipio}</td>
+                        <td style="padding: 0.8rem; text-align: right;">${mun.segmentos.toLocaleString('pt-BR')}</td>
+                        <td style="padding: 0.8rem; text-align: right;">${mun.extensao_km.toFixed(1)} km</td>
+                    `;
+                    tbody.appendChild(tr);
+                });
+            });
+    </script>
+</body>
+</html>

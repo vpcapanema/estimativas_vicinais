@@ -1,0 +1,30 @@
+{
+  "base1_original": {
+    "nome": "Metodologia Original (5 filtros)",
+    "segmentos": 125944,
+    "extensao_km": 1.5583690590354822,
+    "descricao": "5 filtros: tipo highway, exclusão ref, buffer DER, manchas urbanas, comprimento mínimo"
+  },
+  "base2_simples": {
+    "nome": "Metodologia Simples (buffer DER)",
+    "segmentos": 379742,
+    "extensao_km": 3.0090200714722,
+    "descricao": "Apenas exclusão por buffer DER-SP (200m)"
+  },
+  "base3_tipo": {
+    "nome": "Filtrada por Tipo (highway)",
+    "segmentos": 168667,
+    "extensao_km": 1.9204040541864724,
+    "descricao": "Filtros: highway (unclassified/track), ref IS NULL, comprimento >= 200m"
+  },
+  "der_sp": {
+    "nome": "Malha DER-SP",
+    "trechos": 0,
+    "extensao_km": 0
+  },
+  "manchas_urbanas": {
+    "nome": "Manchas Urbanas IBGE 2019",
+    "poligonos": 0,
+    "area_km2": 0
+  }
+}

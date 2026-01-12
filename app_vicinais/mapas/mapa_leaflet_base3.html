@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Base 3 + DER-SP | Vicinais SP</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        #map { height: 100vh; width: 100%; }
+        .legend {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+            font-size: 14px;
+            line-height: 24px;
+        }
+        .legend h4 {
+            margin: 0 0 10px 0;
+            font-size: 16px;
+            color: #333;
+        }
+        .legend-item {
+            display: flex;
+            align-items: center;
+            margin: 5px 0;
+        }
+        .legend-color {
+            width: 20px;
+            height: 3px;
+            margin-right: 8px;
+            border-radius: 2px;
+        }
+        .loading {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+            z-index: 10000;
+            text-align: center;
+        }
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #4CAF50;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 15px;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div id="loading" class="loading">
+        <div class="spinner"></div>
+        <div>Carregando rede rodoviária...</div>
+        <div id="progress" style="margin-top: 10px; color: #666; font-size: 12px;">0%</div>
+    </div>
+    <div id="map"></div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+        const map = L.map('map').setView([-23.5, -48.5], 7);
+
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            attribution: '© OpenStreetMap contributors',
+            maxZoom: 18
+        }).addTo(map);
+
+        const overlays = {};
+        const layerControl = L.control.layers(null, overlays, {
+            collapsed: false,
+            position: 'topright'
+        }).addTo(map);
+
+        async function loadGeoJSON(url, name, color, weight = 2) {
+            try {
+                const response = await fetch(url);
+                if (!response.ok) throw new Error(`HTTP ${response.status}`);
+                
+                const data = await response.json();
+                
+                const layer = L.geoJSON(data, {
+                    style: {
+                        color: color,
+                        weight: weight,
+                        opacity: 0.8
+                    },
+                    onEachFeature: function(feature, layer) {
+                        let popup = `<b>${name}</b><br>`;
+                        if (feature.properties.nome) {
+                            popup += `Nome: ${feature.properties.nome}<br>`;
+                        }
+                        if (feature.properties.tipo_osm || feature.properties.tipo) {
+                            popup += `Tipo: ${feature.properties.tipo_osm || feature.properties.tipo}<br>`;
+                        }
+                        if (feature.properties.extensao_m) {
+                            const km = (feature.properties.extensao_m / 1000).toFixed(2);
+                            popup += `Extensão: ${km} km`;
+                        }
+                        layer.bindPopup(popup);
+                    }
+                });
+                
+                overlays[name] = layer;
+                layerControl.addOverlay(layer, name);
+                
+                return layer;
+            } catch (error) {
+                console.error(`Erro ao carregar ${name}:`, error);
+                return null;
+            }
+        }
+
+        const legend = L.control({position: 'bottomleft'});
+        legend.onAdd = function(map) {
+            const div = L.DomUtil.create('div', 'legend');
+            div.innerHTML = `
+                <h4>🛣️ Rede Rodoviária Completa</h4>
+                <div class="legend-item">
+                    <div class="legend-color" style="background: #4CAF50;"></div>
+                    <span>Vicinais (Base 3) - 168k | 213km</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color" style="background: #D32F2F; height: 4px;"></div>
+                    <span>Rodovias DER-SP - 4,7k | 21km</span>
+                </div>
+            `;
+            return div;
+        };
+        legend.addTo(map);
+
+        async function loadAllLayers() {
+            const loading = document.getElementById('loading');
+            const progress = document.getElementById('progress');
+            
+            try {
+                progress.textContent = '50%';
+                
+                // Vicinais Base 3
+                await loadGeoJSON(
+                    'data/geojson/base3_filtrada.geojson',
+                    'Vicinais (Base 3 - 168k vicinais)',
+                    '#4CAF50',
+                    2
+                );
+                
+                progress.textContent = '100%';
+                
+                // Malha DER (se existir)
+                /*
+                await loadGeoJSON(
+                    'data/geojson/malha_der.geojson',
+                    'Rodovias DER-SP',
+                    '#D32F2F',
+                    3
+                );
+                */
+                
+                loading.style.display = 'none';
+                
+                // Ativar camadas por padrão
+                if (overlays['Vicinais (Base 3 - 168k vicinais)']) {
+                    map.addLayer(overlays['Vicinais (Base 3 - 168k vicinais)']);
+                }
+                
+            } catch (error) {
+                console.error('Erro ao carregar camadas:', error);
+                progress.textContent = 'Erro ao carregar dados';
+            }
+        }
+
+        loadAllLayers();
+    </script>
+</body>
+</html>

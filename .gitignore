@@ -1,0 +1,90 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Arquivos muito grandes (>100MB)
+*.rar
+*.zip
+*.exe
+*.qgz
+dados.exe
+dados.rar
+resultados.rar
+resultados.zip
+tools.rar
+
+# Dados brutos
+dados/
+DOCs/
+Nova pasta/
+ETAPA2_HIERARQUIZACAO/
+
+# Resultados grandes (GeoPackages e shapefiles)
+resultados/*.gpkg
+resultados/*.shp
+resultados/*.dbf
+resultados/*.shx
+resultados/*.prj
+resultados/*.cpg
+resultados/*.qmd
+resultados/ROTAS_SP1.*
+
+# Manter apenas estrutura de pastas de resultados
+resultados/slides/
+resultados/estatisticas/
+resultados/mapas/
+
+# GeoJSON grandes (>100MB) - serão servidos via GitHub LFS ou CDN
+app_vicinais/data/geojson/*.geojson
+
+# Mapas Folium antigos (grandes, substituídos por Leaflet)
+app_vicinais/mapas/mapa_base1_vs_base3.html
+app_vicinais/mapas/mapa_base3_completa.html
+app_vicinais/mapas/mapa_comparativo_bases.html
+app_vicinais/mapas/mapa_geral.html
+app_vicinais/mapas/mapa_malha_der.html
+app_vicinais/mapas/mapa_manchas_urbanas.html
+app_vicinais/mapas/mapa_rede_completa.html
+app_vicinais/mapas/mapa_top10.html
+app_vicinais/mapas/mapa_visao_integrada.html
+
+# Incluir mapas Leaflet pequenos
+!app_vicinais/mapas/mapa_leaflet_*.html
+
+# Tools compilados
+tools/osm2pgsql-2.2.0.tar.gz
+tools/osm2pgsql-2.2.0.zip
+tools/osm2pgsql-2.2.0/
+
+# Banco de dados
+*.db
+*.sqlite
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporários
+*.tmp
+*.bak
+*~
+temp_list.html

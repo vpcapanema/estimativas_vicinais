@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dados - Estradas Vicinais SP</title>
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo">🛣️ Estradas Vicinais SP</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="objetivos.html">Objetivos</a></li>
+                <li><a href="dados.html">Dados</a></li>
+                <li><a href="metodologia.html">Metodologia</a></li>
+                <li><a href="resultados.html">Resultados</a></li>
+                <li><a href="conclusao.html">Conclusão</a></li>
+                <li><a href="mapas.html">Mapas</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>Dados Utilizados</h1>
+        <p class="subtitle">Fontes de dados e informações geográficas</p>
+    </header>
+
+    <div class="container">
+        <section>
+            <h2>Fontes de Dados</h2>
+            <p>Este estudo integra três principais fontes de dados geoespaciais oficiais e colaborativos:</p>
+        </section>
+
+        <section class="question-section">
+            <h2>🗺️ OpenStreetMap (OSM)</h2>
+            <p><strong>Tipo:</strong> Base de dados geográfica colaborativa mundial</p>
+            <p><strong>Data de extração:</strong> Janeiro de 2026</p>
+            <p><strong>Dados utilizados:</strong> Rede viária completa do Estado de São Paulo</p>
+            
+            <h3>Atributos extraídos:</h3>
+            <ul style="margin: 1rem 0 2rem 2rem; line-height: 2;">
+                <li><strong>highway:</strong> tipo de via (unclassified, track, road, etc.)</li>
+                <li><strong>name:</strong> nome da via quando disponível</li>
+                <li><strong>ref:</strong> sigla de rodovia (SP-xxx, BR-xxx)</li>
+                <li><strong>surface:</strong> tipo de pavimentação</li>
+                <li><strong>maxspeed:</strong> velocidade máxima</li>
+                <li><strong>lanes:</strong> número de faixas</li>
+                <li><strong>geometry:</strong> geometria vetorial (LineString)</li>
+            </ul>
+
+            <h3>Volume de dados:</h3>
+            <div class="stats-grid" style="grid-template-columns: repeat(2, 1fr);">
+                <div class="stat-card">
+                    <span class="stat-number">2,78M</span>
+                    <span class="stat-label">vias totais no OSM</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">1,00M</span>
+                    <span class="stat-label">vias no Estado de SP</span>
+                </div>
+            </div>
+
+            <div class="alert alert-info">
+                <strong>ℹ️ Sobre o OpenStreetMap:</strong> O OSM é um projeto colaborativo que cria e distribui 
+                dados geográficos livres. A qualidade dos dados varia por região, sendo mais completo em áreas 
+                urbanas e rotas principais. Para este estudo, foram aplicados filtros rigorosos para garantir 
+                qualidade dos dados de vicinais.
+            </div>
+        </section>
+
+        <section class="question-section">
+            <h2>📍 IBGE - Instituto Brasileiro de Geografia e Estatística</h2>
+            <p><strong>Tipo:</strong> Dados geográficos e demográficos oficiais</p>
+            <p><strong>Ano de referência:</strong> 2022 (Censo) e 2020 (malhas territoriais)</p>
+            
+            <h3>Dados utilizados:</h3>
+            <ul style="margin: 1rem 0 2rem 2rem; line-height: 2;">
+                <li><strong>Malha municipal:</strong> limites dos 645 municípios paulistas</li>
+                <li><strong>População:</strong> população total e urbana/rural (Censo 2022)</li>
+                <li><strong>Área territorial:</strong> extensão territorial de cada município</li>
+                <li><strong>Áreas urbanizadas:</strong> manchas urbanas 2019 (para exclusão de vias urbanas)</li>
+            </ul>
+
+            <div class="stats-grid" style="grid-template-columns: repeat(3, 1fr);">
+                <div class="stat-card">
+                    <span class="stat-number">645</span>
+                    <span class="stat-label">municípios</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">44,6M</span>
+                    <span class="stat-label">habitantes</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">248.219</span>
+                    <span class="stat-label">km² área total</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="question-section">
+            <h2>🛣️ DER-SP - Departamento de Estradas de Rodagem</h2>
+            <p><strong>Tipo:</strong> Malha rodoviária estadual oficial</p>
+            <p><strong>Data:</strong> Base cartográfica oficial DER-SP</p>
+            
+            <h3>Dados utilizados:</h3>
+            <ul style="margin: 1rem 0 2rem 2rem; line-height: 2;">
+                <li><strong>Malha rodoviária estadual:</strong> rodovias sob jurisdição DER-SP</li>
+                <li><strong>Geometria vetorial:</strong> traçado oficial das rodovias</li>
+                <li><strong>Uso:</strong> exclusão de sobreposições (buffer de 200m)</li>
+            </ul>
+
+            <div class="stats-grid" style="grid-template-columns: repeat(2, 1fr);">
+                <div class="stat-card">
+                    <span class="stat-number">4.779</span>
+                    <span class="stat-label">trechos rodoviários</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">21.674</span>
+                    <span class="stat-label">km de rodovias</span>
+                </div>
+            </div>
+
+            <div class="alert alert-warning">
+                <strong>⚠️ Importante:</strong> A malha DER-SP foi utilizada para excluir sobreposições e garantir 
+                que apenas estradas vicinais (não oficiais) fossem mapeadas. Foi aplicado buffer de 200m para 
+                evitar duplicações.
+            </div>
+        </section>
+
+        <section>
+            <h2>Processamento e Integração</h2>
+            <p>Os dados foram processados e integrados utilizando as seguintes ferramentas:</p>
+
+            <div class="features-grid" style="grid-template-columns: repeat(2, 1fr);">
+                <div class="feature-card">
+                    <div class="icon">🐍</div>
+                    <h3>Python 3.12</h3>
+                    <p>Linguagem de programação principal para processamento dos dados</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">🗺️</div>
+                    <h3>GeoPandas</h3>
+                    <p>Manipulação e análise de dados geoespaciais</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">🐘</div>
+                    <h3>PostgreSQL + PostGIS</h3>
+                    <p>Banco de dados espacial para análises complexas</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">🌐</div>
+                    <h3>Folium</h3>
+                    <p>Criação de mapas interativos baseados em Leaflet.js</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Limitações dos Dados</h2>
+            <div class="alert alert-warning">
+                <h4>🔍 Completude do OpenStreetMap</h4>
+                <p>
+                    Os dados do OSM são colaborativos e podem ter variações de completude entre regiões. 
+                    Áreas rurais remotas podem estar sub-representadas.
+                </p>
+            </div>
+
+            <div class="alert alert-warning">
+                <h4>🔍 Classificação de Vicinais</h4>
+                <p>
+                    A distinção entre vicinais e outras vias locais depende da classificação atribuída 
+                    por colaboradores do OSM, podendo haver inconsistências.
+                </p>
+            </div>
+
+            <div class="alert alert-warning">
+                <h4>🔍 Temporalidade</h4>
+                <p>
+                    Os dados refletem o estado da rede viária no momento da extração (janeiro 2026). 
+                    Mudanças posteriores não são contempladas.
+                </p>
+            </div>
+        </section>
+
+        <div class="nav-buttons">
+            <a href="objetivos.html">← Objetivos</a>
+            <a href="metodologia.html">Metodologia →</a>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p><strong>Estradas Vicinais SP</strong> — Uma análise exploratória</p>
+            <p>Dados: OpenStreetMap, DER-SP, IBGE | Desenvolvido com Python, GeoPandas, Folium e Chart.js</p>
+            <p style="margin-top: 1rem; font-size: 0.9rem;">📊 Seção 02 - Dados</p>
+        </div>
+    </footer>
+</body>
+</html>

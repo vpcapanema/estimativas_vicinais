@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metodologia - Estradas Vicinais SP</title>
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo">🛣️ Estradas Vicinais SP</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="objetivos.html">Objetivos</a></li>
+                <li><a href="dados.html">Dados</a></li>
+                <li><a href="metodologia.html">Metodologia</a></li>
+                <li><a href="resultados.html">Resultados</a></li>
+                <li><a href="conclusao.html">Conclusão</a></li>
+                <li><a href="mapas.html">Mapas</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>Metodologia</h1>
+        <p class="subtitle">Procedimentos e critérios de análise</p>
+    </header>
+
+    <div class="container">
+        <section>
+            <h2>Visão Geral</h2>
+            <p>
+                A metodologia adotada neste estudo combina técnicas de geoprocessamento e análise espacial 
+                para identificar, classificar e quantificar a rede de estradas vicinais do Estado de São Paulo. 
+                O processo foi dividido em cinco etapas principais.
+            </p>
+        </section>
+
+        <section class="question-section">
+            <h2>Etapa 1: Extração e Preparação dos Dados</h2>
+            
+            <h3>1.1 Extração do OpenStreetMap</h3>
+            <p>Extração da rede viária completa do Estado de São Paulo utilizando osm2pgsql:</p>
+            <ul style="margin: 1rem 0 1.5rem 2rem; line-height: 2;">
+                <li>Base de dados: planet_osm_roads (tabela de vias)</li>
+                <li>Área de estudo: Estado de São Paulo (bbox: -53.18, -25.98, -44.08, -19.71)</li>
+                <li>Total extraído: 2.778.741 vias</li>
+            </ul>
+
+            <h3>1.2 Importação da Malha Municipal</h3>
+            <p>Importação dos limites municipais do IBGE (malha 2020):</p>
+            <ul style="margin: 1rem 0 1.5rem 2rem; line-height: 2;">
+                <li>645 municípios paulistas</li>
+                <li>Atributos: código IBGE, nome, área, população</li>
+                <li>Sistema de coordenadas: EPSG:31983 (SIRGAS 2000 / UTM 23S)</li>
+            </ul>
+
+            <h3>1.3 Importação da Malha DER-SP</h3>
+            <p>Importação da malha rodoviária oficial do DER-SP:</p>
+            <ul style="margin: 1rem 0 1.5rem 2rem; line-height: 2;">
+                <li>4.779 trechos rodoviários oficiais</li>
+                <li>21.674 km de extensão</li>
+                <li>Utilizado para exclusão de sobreposições</li>
+            </ul>
+        </section>
+
+        <section class="question-section">
+            <h2>Etapa 2: Filtros de Classificação</h2>
+            <p>Aplicação de critérios rigorosos para identificar estradas vicinais:</p>
+
+            <h3>Filtro 1: Tipo de Via (highway)</h3>
+            <div class="tip">
+                <strong>Critério:</strong> highway IN ('unclassified', 'track', 'road')<br>
+                <strong>Justificativa:</strong> Estradas vicinais são tipicamente classificadas como "unclassified" 
+                (vias locais não oficiais) ou "track" (trilhas rurais e estradas de terra).
+            </div>
+
+            <h3>Filtro 2: Exclusão de Rodovias Oficiais</h3>
+            <div class="tip">
+                <strong>Critério:</strong> ref IS NULL<br>
+                <strong>Justificativa:</strong> Vias com atributo "ref" possuem sigla oficial (SP-xxx, BR-xxx) 
+                e são rodovias estaduais/federais, não vicinais.
+            </div>
+
+            <h3>Filtro 3: Comprimento Mínimo</h3>
+            <div class="tip">
+                <strong>Critério:</strong> comprimento ≥ 200 metros<br>
+                <strong>Justificativa:</strong> Segmentos muito curtos podem representar acessos a propriedades 
+                ou fragmentação de dados, não constituindo vicinais propriamente ditas.
+            </div>
+
+            <h3>Filtro 4: Sobreposição com DER-SP</h3>
+            <div class="tip">
+                <strong>Critério:</strong> distância > 200m da malha DER-SP<br>
+                <strong>Justificativa:</strong> Evitar duplicação de vias já mapeadas na malha oficial estadual.
+            </div>
+
+            <div class="alert alert-success">
+                <h4>✅ Resultado dos Filtros</h4>
+                <p><strong>Total após filtros:</strong> 168.667 vicinais (213.165 km)</p>
+                <p><strong>Redução:</strong> 94,3% das vias OSM foram excluídas pelos filtros</p>
+                <p><strong>Municípios com vicinais:</strong> 644 de 645 (99,8%)</p>
+            </div>
+        </section>
+
+        <section class="question-section">
+            <h2>Etapa 3: Cálculo de Indicadores</h2>
+            <p>Para cada município, foram calculados os seguintes indicadores:</p>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="icon">📏</div>
+                    <h3>Extensão Total (km)</h3>
+                    <p>Soma do comprimento de todas as vicinais no município, calculado em coordenadas geográficas (WGS84).</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">🔢</div>
+                    <h3>Número de Segmentos</h3>
+                    <p>Contagem de segmentos viários individuais (cada via pode ter múltiplos segmentos).</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">📊</div>
+                    <h3>Densidade por Área</h3>
+                    <p>Extensão total dividida pela área territorial do município (km/km²).</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">👥</div>
+                    <h3>Disponibilidade</h3>
+                    <p>Extensão total por 1000 habitantes (km/1000hab), indicador de acessibilidade.</p>
+                </div>
+            </div>
+
+            <h3>Fórmulas Utilizadas</h3>
+            <div style="background-color: var(--bg-light); padding: 1.5rem; border-radius: 8px; margin: 1.5rem 0;">
+                <p><strong>Extensão total (E):</strong></p>
+                <p style="font-family: monospace; margin-left: 2rem;">E = Σ length(geometry_i)</p>
+                
+                <p style="margin-top: 1rem;"><strong>Densidade por área (D_área):</strong></p>
+                <p style="font-family: monospace; margin-left: 2rem;">D_área = E / A_município</p>
+                
+                <p style="margin-top: 1rem;"><strong>Disponibilidade (D_pop):</strong></p>
+                <p style="font-family: monospace; margin-left: 2rem;">D_pop = (E / P_município) × 1000</p>
+            </div>
+        </section>
+
+        <section class="question-section">
+            <h2>Etapa 4: Análise Espacial</h2>
+            
+            <h3>4.1 Análise de Distribuição</h3>
+            <ul style="margin: 1rem 0 1.5rem 2rem; line-height: 2;">
+                <li>Classificação de municípios por faixas de extensão</li>
+                <li>Identificação de concentração espacial (clusters)</li>
+                <li>Análise de padrões regionais</li>
+            </ul>
+
+            <h3>4.2 Análise de Disparidades</h3>
+            <ul style="margin: 1rem 0 1.5rem 2rem; line-height: 2;">
+                <li>Cálculo de desvio em relação à média estadual</li>
+                <li>Identificação de outliers (valores extremos)</li>
+                <li>Comparação entre regiões geográficas</li>
+            </ul>
+        </section>
+
+        <section class="question-section">
+            <h2>Etapa 5: Visualização</h2>
+            
+            <h3>5.1 Mapas Temáticos</h3>
+            <p>Criação de mapas interativos utilizando Folium (Leaflet.js):</p>
+            <ul style="margin: 1rem 0 1.5rem 2rem; line-height: 2;">
+                <li>Mapa de extensão total por município (coroplético)</li>
+                <li>Mapa de densidade por área</li>
+                <li>Mapa de disponibilidade por habitante</li>
+                <li>Mapa de distribuição por tipo de via</li>
+            </ul>
+
+            <h3>5.2 Gráficos Estatísticos</h3>
+            <p>Visualizações utilizando Chart.js:</p>
+            <ul style="margin: 1rem 0 1.5rem 2rem; line-height: 2;">
+                <li>Histogramas de distribuição</li>
+                <li>Gráficos de barras (ranking de municípios)</li>
+                <li>Gráficos de pizza (proporções por tipo)</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Ferramentas Computacionais</h2>
+            <div class="features-grid" style="grid-template-columns: repeat(3, 1fr);">
+                <div class="feature-card">
+                    <h3>Processamento</h3>
+                    <ul style="font-size: 0.9rem; line-height: 1.8;">
+                        <li>Python 3.12</li>
+                        <li>GeoPandas 0.14</li>
+                        <li>PostgreSQL 14</li>
+                        <li>PostGIS 3.3</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Visualização</h3>
+                    <ul style="font-size: 0.9rem; line-height: 1.8;">
+                        <li>Folium 0.15</li>
+                        <li>Chart.js 4.4</li>
+                        <li>HTML5/CSS3</li>
+                        <li>JavaScript</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Análise</h3>
+                    <ul style="font-size: 0.9rem; line-height: 1.8;">
+                        <li>NumPy</li>
+                        <li>Pandas</li>
+                        <li>Shapely</li>
+                        <li>SQLAlchemy</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <div class="nav-buttons">
+            <a href="dados.html">← Dados</a>
+            <a href="resultados.html">Resultados →</a>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p><strong>Estradas Vicinais SP</strong> — Uma análise exploratória</p>
+            <p>Dados: OpenStreetMap, DER-SP, IBGE | Desenvolvido com Python, GeoPandas, Folium e Chart.js</p>
+            <p style="margin-top: 1rem; font-size: 0.9rem;">📊 Seção 03 - Metodologia</p>
+        </div>
+    </footer>
+</body>
+</html>

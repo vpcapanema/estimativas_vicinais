@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resultados - Estradas Vicinais SP</title>
+    <link rel="stylesheet" href="assets/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo">🛣️ Estradas Vicinais SP</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="objetivos.html">Objetivos</a></li>
+                <li><a href="dados.html">Dados</a></li>
+                <li><a href="metodologia.html">Metodologia</a></li>
+                <li><a href="resultados.html">Resultados</a></li>
+                <li><a href="conclusao.html">Conclusão</a></li>
+                <li><a href="mapas.html">Mapas</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>Resultados</h1>
+        <p class="subtitle">Comparação das três metodologias desenvolvidas</p>
+    </header>
+
+    <div class="container">
+        <!-- RESUMO DAS TRÊS BASES -->
+        <section class="question-section">
+            <h2>📊 Resumo das Três Metodologias</h2>
+            
+            <div class="stats-grid" style="grid-template-columns: repeat(3, 1fr);">
+                <div class="stat-card" style="border-left: 4px solid #2196F3;">
+                    <span class="stat-number">125.944</span>
+                    <span class="stat-label">Base 1: Original</span>
+                    <span class="stat-description">166.428 km</span>
+                </div>
+                <div class="stat-card" style="border-left: 4px solid #FF9800;">
+                    <span class="stat-number">379.742</span>
+                    <span class="stat-label">Base 2: Simples</span>
+                    <span class="stat-description">334.001 km</span>
+                </div>
+                <div class="stat-card" style="border-left: 4px solid #4CAF50;">
+                    <span class="stat-number">168.667</span>
+                    <span class="stat-label">Base 3: Filtrada ✅</span>
+                    <span class="stat-description">213.165 km</span>
+                </div>
+            </div>
+
+            <h3 style="margin-top: 2rem;">Detalhamento dos Filtros por Base</h3>
+
+            <table style="width: 100%; border-collapse: collapse; margin: 2rem 0;">
+                <thead style="background-color: var(--primary-color); color: white;">
+                    <tr>
+                        <th style="padding: 1rem; text-align: left;">Base</th>
+                        <th style="padding: 1rem; text-align: center;">Segmentos</th>
+                        <th style="padding: 1rem; text-align: left;">Filtros Aplicados</th>
+                    </tr>
+                </thead>
+                <tbody style="background-color: white;">
+                    <tr style="border-bottom: 1px solid var(--border-color);">
+                        <td style="padding: 1rem;"><strong style="color: #2196F3;">🔵 Base 1<br>Original</strong></td>
+                        <td style="padding: 1rem; text-align: center;">125.944</td>
+                        <td style="padding: 1rem;">
+                            <strong>5 filtros:</strong>
+                            <ol style="margin: 0.5rem 0 0 1.5rem; line-height: 1.8;">
+                                <li>highway IN (unclassified, track, road, service, residential)</li>
+                                <li>ref IS NULL (sem sigla oficial)</li>
+                                <li>Buffer DER-SP 200m (exclusão de rodovias)</li>
+                                <li>Fora de manchas urbanas IBGE 2019</li>
+                                <li>Comprimento ≥ 200m</li>
+                            </ol>
+                        </td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid var(--border-color);">
+                        <td style="padding: 1rem;"><strong style="color: #FF9800;">🟠 Base 2<br>Simples</strong></td>
+                        <td style="padding: 1rem; text-align: center;">379.742</td>
+                        <td style="padding: 1rem;">
+                            <strong>1 filtro:</strong>
+                            <ol style="margin: 0.5rem 0 0 1.5rem; line-height: 1.8;">
+                                <li>Buffer DER-SP 200m (exclusão de rodovias)</li>
+                            </ol>
+                            <div class="alert alert-warning" style="margin-top: 1rem;">
+                                <strong>⚠️ Contaminação:</strong> 48% de vias urbanas, pedestres e de serviço
+                            </div>
+                        </td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid var(--border-color);">
+                        <td style="padding: 1rem;"><strong style="color: #4CAF50;">🟢 Base 3<br>Filtrada ✅</strong></td>
+                        <td style="padding: 1rem; text-align: center;">168.667</td>
+                        <td style="padding: 1rem;">
+                            <strong>3 filtros:</strong>
+                            <ol style="margin: 0.5rem 0 0 1.5rem; line-height: 1.8;">
+                                <li>highway IN (unclassified, track, road) - apenas vicinais verdadeiras</li>
+                                <li>ref IS NULL (sem sigla oficial)</li>
+                                <li>Comprimento ≥ 200m</li>
+                            </ol>
+                            <div class="alert alert-success" style="margin-top: 1rem;">
+                                <strong>✅ Recomendada:</strong> Melhor equilíbrio entre qualidade e abrangência
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="chart-container">
+                <canvas id="chartComparativo"></canvas>
+            </div>
+        </section>
+
+        <!-- MAPA 1: COMPARATIVO DAS TRÊS BASES -->
+        <section class="question-section">
+            <h2>🗺️ Mapa 1: Comparativo das Três Bases</h2>
+            <p class="question-subtitle">
+                Visualização espacial com as três metodologias sobrepostas
+            </p>
+
+            <div class="alert alert-info">
+                <strong>💡 Controle de Camadas:</strong> Use o controle no canto superior direito 
+                para ativar/desativar cada base e comparar as diferentes metodologias.
+                <br><br>
+                <strong>Legenda:</strong>
+                <ul style="margin-top: 0.5rem;">
+                    <li><span style="color: #2196F3;">🔵 Base 1 (Azul)</span> - Original: 5 filtros</li>
+                    <li><span style="color: #FF9800;">🟠 Base 2 (Laranja)</span> - Simples: 1 filtro</li>
+                    <li><span style="color: #4CAF50;">🟢 Base 3 (Verde)</span> - Filtrada: 3 filtros ✅</li>
+                </ul>
+            </div>
+
+            <div class="map-container">
+                <iframe src="mapas/mapa_comparativo_bases.html"></iframe>
+            </div>
+            <a href="mapas/mapa_comparativo_bases.html" target="_blank" class="map-link">
+                🔍 Abrir mapa comparativo em tela cheia
+            </a>
+        </section>
+
+        <!-- MAPA 2: BASE 1 vs BASE 3 -->
+        <section class="question-section">
+            <h2>🔄 Mapa 2: Comparação Base 1 vs Base 3</h2>
+            <p class="question-subtitle">
+                Análise das diferenças entre a metodologia original (5 filtros) e a filtrada (3 filtros)
+            </p>
+
+            <div class="tip">
+                <h4>📝 Diferença Principal:</h4>
+                <p>
+                    A Base 3 (168.667 vicinais) possui <strong>34% mais segmentos</strong> que a Base 1 (125.944).
+                    Isso ocorre porque a Base 1 aplica filtro de manchas urbanas e aceita tipos highway 
+                    mais amplos (residential, service), enquanto a Base 3 é mais específica (apenas unclassified, track).
+                </p>
+            </div>
+
+            <div class="map-container">
+                <iframe src="mapas/mapa_base1_vs_base3.html"></iframe>
+            </div>
+            <a href="mapas/mapa_base1_vs_base3.html" target="_blank" class="map-link">
+                🔍 Abrir comparação em tela cheia
+            </a>
+        </section>
+
+        <!-- MAPA 3: BASE 3 + MALHA DER-SP -->
+        <section class="question-section">
+            <h2>🛣️ Mapa 3: Vicinais (Base 3) + Malha DER-SP</h2>
+            <p class="question-subtitle">
+                Rede rodoviária completa: vicinais municipais + rodovias estaduais
+            </p>
+
+            <div class="stats-summary" style="grid-template-columns: repeat(2, 1fr);">
+                <div class="stat-item">
+                    <div class="stat-value" style="color: #4CAF50;">168.667</div>
+                    <div class="stat-text">Vicinais (213.165 km)</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" style="color: #D32F2F;">4.779</div>
+                    <div class="stat-text">Rodovias DER (21.691 km)</div>
+                </div>
+            </div>
+
+            <div class="map-container">
+                <iframe src="mapas/mapa_base3_der.html"></iframe>
+            </div>
+            <a href="mapas/mapa_base3_der.html" target="_blank" class="map-link">
+                🔍 Abrir mapa em tela cheia
+            </a>
+        </section>
+
+        <!-- MAPA 4: VISÃO INTEGRADA -->
+        <section class="question-section">
+            <h2>🌐 Mapa 4: Visão Integrada (Todas as Camadas)</h2>
+            <p class="question-subtitle">
+                Todas as bases sobrepostas + malha DER-SP para análise completa
+            </p>
+
+            <div class="map-container">
+                <iframe src="mapas/mapa_visao_integrada.html"></iframe>
+            </div>
+            <a href="mapas/mapa_visao_integrada.html" target="_blank" class="map-link">
+                🔍 Abrir visão integrada em tela cheia
+            </a>
+        </section>
+
+        <!-- ANÁLISE DETALHADA BASE 3 -->
+        <section class="question-section">
+            <h2>🎯 Análise Detalhada - Base 3 (Recomendada)</h2>
+            
+            <div class="features-grid" style="grid-template-columns: repeat(2, 1fr);">
+                <div class="feature-card">
+                    <div class="icon">✅</div>
+                    <h3>Qualidade</h3>
+                    <p>Apenas tipos highway verdadeiramente vicinais (unclassified 67,8% + track 32,2%)</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">⚡</div>
+                    <h3>Performance</h3>
+                    <p>Processamento rápido com GeoPandas, sem operações espaciais complexas</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">📊</div>
+                    <h3>Abrangência</h3>
+                    <p>644 municípios (99,8%) com cobertura de 213.165 km</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">🎯</div>
+                    <h3>Precisão</h3>
+                    <p>Eliminou 55,6% de contaminação da Base 2 (vias urbanas/pedestres/serviço)</p>
+                </div>
+            </div>
+
+            <h3 style="margin-top: 2rem;">Distribuição por Tipo de Via</h3>
+            <div class="chart-container">
+                <canvas id="chartTipoVia"></canvas>
+            </div>
+
+            <h3 style="margin-top: 2rem;">Top 20 Municípios</h3>
+            <div class="chart-container">
+                <canvas id="chartTopMunicipios"></canvas>
+            </div>
+        </section>
+
+        <div class="nav-buttons">
+            <a href="metodologia.html">← Metodologia</a>
+            <a href="conclusao.html">Conclusão →</a>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p><strong>Estradas Vicinais SP</strong> — Uma análise exploratória</p>
+            <p>Dados: OpenStreetMap, DER-SP, IBGE | Desenvolvido com Python, GeoPandas, Folium e Chart.js</p>
+            <p style="margin-top: 1rem; font-size: 0.9rem;">📊 Seção 05 - Resultados</p>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script>
+        // Dados embedados
+        const statsComparativas = {
+            base1: { segmentos: 125944, extensao_km: 166.428 },
+            base2: { segmentos: 379742, extensao_km: 334.001 },
+            base3: { segmentos: 168667, extensao_km: 213.165 }
+        };
+
+        const statsBase3 = {
+            top_municipios: [
+                {"municipio": "Boa Esperança do Sul", "segmentos": 2308, "extensao_km": 2641.16},
+                {"municipio": "Ipuã", "segmentos": 2296, "extensao_km": 2512.63},
+                {"municipio": "Pirassununga", "segmentos": 2341, "extensao_km": 1962.65},
+                {"municipio": "São Joaquim da Barra", "segmentos": 1639, "extensao_km": 1952.09},
+                {"municipio": "Araraquara", "segmentos": 1231, "extensao_km": 1861.83},
+                {"municipio": "Capão Bonito", "segmentos": 2280, "extensao_km": 1734.95},
+                {"municipio": "Piracicaba", "segmentos": 1734, "extensao_km": 1575.31},
+                {"municipio": "Catanduva", "segmentos": 1638, "extensao_km": 1541.76},
+                {"municipio": "Ituverava", "segmentos": 1186, "extensao_km": 1366.37},
+                {"municipio": "Buri", "segmentos": 1325, "extensao_km": 1347.84},
+                {"municipio": "São Carlos", "segmentos": 1195, "extensao_km": 1336.90},
+                {"municipio": "Pedregulho", "segmentos": 1952, "extensao_km": 1335.14},
+                {"municipio": "Barretos", "segmentos": 957, "extensao_km": 1279.54},
+                {"municipio": "Assis", "segmentos": 1274, "extensao_km": 1277.14},
+                {"municipio": "Bariri", "segmentos": 1038, "extensao_km": 1071.24},
+                {"municipio": "Itaí", "segmentos": 798, "extensao_km": 1045.02},
+                {"municipio": "Itápolis", "segmentos": 847, "extensao_km": 946.40},
+                {"municipio": "Presidente Venceslau", "segmentos": 603, "extensao_km": 906.93},
+                {"municipio": "Campinas", "segmentos": 1316, "extensao_km": 897.59},
+                {"municipio": "Descalvado", "segmentos": 565, "extensao_km": 875.18}
+            ]
+        };
+
+        // Gráfico Comparativo
+        const ctx1 = document.getElementById('chartComparativo').getContext('2d');
+        new Chart(ctx1, {
+            type: 'bar',
+            data: {
+                labels: ['Base 1\nOriginal', 'Base 2\nSimples', 'Base 3\nFiltrada ✅'],
+                datasets: [{
+                    label: 'Número de Segmentos',
+                    data: [
+                        statsComparativas.base1.segmentos,
+                        statsComparativas.base2.segmentos,
+                        statsComparativas.base3.segmentos
+                    ],
+                    backgroundColor: ['#2196F3', '#FF9800', '#4CAF50']
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    title: {
+                        display: true,
+                        text: 'Comparação: Número de Segmentos por Metodologia'
+                    }
+                }
+            }
+        });
+
+        // Gráfico Tipo de Via
+        const ctx2 = document.getElementById('chartTipoVia').getContext('2d');
+        new Chart(ctx2, {
+            type: 'pie',
+            data: {
+                labels: ['Unclassified (67,8%)', 'Track (32,2%)'],
+                datasets: [{
+                    data: [67.8, 32.2],
+                    backgroundColor: ['#2c5530', '#8bc34a']
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    title: {
+                        display: true,
+                        text: 'Distribuição por Tipo de Via (Base 3)'
+                    }
+                }
+            }
+        });
+
+        // Gráfico Top Municípios
+        const ctx3 = document.getElementById('chartTopMunicipios').getContext('2d');
+        const top20 = statsBase3.top_municipios.slice(0, 20);
+        
+        new Chart(ctx3, {
+            type: 'bar',
+            data: {
+                labels: top20.map(m => m.municipio),
+                datasets: [{
+                    label: 'Extensão (km)',
+                    data: top20.map(m => m.extensao_km),
+                    backgroundColor: '#2c5530'
+                }]
+            },
+            options: {
+                indexAxis: 'y',
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    title: {
+                        display: true,
+                        text: 'Top 20 Municípios por Extensão de Vicinais'
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>

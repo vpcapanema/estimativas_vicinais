@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa Comparativo - 3 Bases | Vicinais SP</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        #map { height: 100vh; width: 100%; }
+        .legend {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+            font-size: 14px;
+            line-height: 24px;
+        }
+        .legend h4 {
+            margin: 0 0 10px 0;
+            font-size: 16px;
+            color: #333;
+        }
+        .legend-item {
+            display: flex;
+            align-items: center;
+            margin: 5px 0;
+        }
+        .legend-color {
+            width: 20px;
+            height: 3px;
+            margin-right: 8px;
+            border-radius: 2px;
+        }
+        .loading {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+            z-index: 10000;
+            text-align: center;
+        }
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #2196F3;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 15px;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div id="loading" class="loading">
+        <div class="spinner"></div>
+        <div>Carregando mapas...</div>
+        <div id="progress" style="margin-top: 10px; color: #666; font-size: 12px;">0%</div>
+    </div>
+    <div id="map"></div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+        // Inicializar mapa
+        const map = L.map('map').setView([-23.5, -48.5], 7);
+
+        // Base map
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            attribution: '© OpenStreetMap contributors',
+            maxZoom: 18
+        }).addTo(map);
+
+        // Controle de camadas
+        const overlays = {};
+        const layerControl = L.control.layers(null, overlays, {
+            collapsed: false,
+            position: 'topright'
+        }).addTo(map);
+
+        // Função para carregar GeoJSON
+        async function loadGeoJSON(url, name, color, weight = 2) {
+            try {
+                const response = await fetch(url);
+                if (!response.ok) throw new Error(`HTTP ${response.status}`);
+                
+                const data = await response.json();
+                
+                const layer = L.geoJSON(data, {
+                    style: {
+                        color: color,
+                        weight: weight,
+                        opacity: 0.7
+                    },
+                    onEachFeature: function(feature, layer) {
+                        let popup = `<b>${name}</b><br>`;
+                        if (feature.properties.nome) {
+                            popup += `Nome: ${feature.properties.nome}<br>`;
+                        }
+                        if (feature.properties.tipo_osm) {
+                            popup += `Tipo: ${feature.properties.tipo_osm}<br>`;
+                        }
+                        if (feature.properties.extensao_m) {
+                            const km = (feature.properties.extensao_m / 1000).toFixed(2);
+                            popup += `Extensão: ${km} km`;
+                        }
+                        layer.bindPopup(popup);
+                    }
+                });
+                
+                overlays[name] = layer;
+                layerControl.addOverlay(layer, name);
+                
+                return layer;
+            } catch (error) {
+                console.error(`Erro ao carregar ${name}:`, error);
+                return null;
+            }
+        }
+
+        // Legenda
+        const legend = L.control({position: 'bottomleft'});
+        legend.onAdd = function(map) {
+            const div = L.DomUtil.create('div', 'legend');
+            div.innerHTML = `
+                <h4>📊 Metodologias</h4>
+                <div class="legend-item">
+                    <div class="legend-color" style="background: #2196F3;"></div>
+                    <span>Base 1: Original (125k) - 5 filtros</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color" style="background: #FF9800;"></div>
+                    <span>Base 2: Simples (379k) - 1 filtro</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color" style="background: #4CAF50;"></div>
+                    <span>Base 3: Filtrada (168k) ✅ - 3 filtros</span>
+                </div>
+            `;
+            return div;
+        };
+        legend.addTo(map);
+
+        // Carregar dados
+        async function loadAllLayers() {
+            const loading = document.getElementById('loading');
+            const progress = document.getElementById('progress');
+            
+            try {
+                // Carregar metadados
+                const metaResponse = await fetch('data/geojson/metadata.json');
+                const metadata = await metaResponse.json();
+                
+                progress.textContent = '33%';
+                
+                // Base 3 - Filtrada (menor, carrega primeiro)
+                await loadGeoJSON(
+                    'data/geojson/base3_filtrada.geojson',
+                    'Base 3: Filtrada ✅ (168.667 vicinais | 213km) - 3 filtros',
+                    '#4CAF50',
+                    2
+                );
+                
+                progress.textContent = '66%';
+                
+                // Base 1 - Original
+                await loadGeoJSON(
+                    'data/geojson/base1_original.geojson',
+                    'Base 1: Original (125.944 vicinais | 166km) - 5 filtros',
+                    '#2196F3',
+                    2
+                );
+                
+                progress.textContent = '100%';
+                
+                // Base 2 - Simples (maior, carrega por último - opcional)
+                // Comentado para melhor performance inicial
+                /*
+                await loadGeoJSON(
+                    'data/geojson/base2_simples.geojson',
+                    'Base 2: Simples (379.742 vicinais | 334km) - 1 filtro',
+                    '#FF9800',
+                    1
+                );
+                */
+                
+                loading.style.display = 'none';
+                
+                // Ativar Base 3 por padrão
+                if (overlays['Base 3: Filtrada ✅ (168.667 vicinais | 213km) - 3 filtros']) {
+                    map.addLayer(overlays['Base 3: Filtrada ✅ (168.667 vicinais | 213km) - 3 filtros']);
+                }
+                
+            } catch (error) {
+                console.error('Erro ao carregar camadas:', error);
+                progress.textContent = 'Erro ao carregar dados';
+            }
+        }
+
+        // Iniciar carregamento
+        loadAllLayers();
+    </script>
+</body>
+</html>

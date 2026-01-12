@@ -1,0 +1,26 @@
+{
+  "base1_original": {
+    "nome": "Base 1 - Original",
+    "descricao": "5 filtros: highway + ref + DER buffer + urbano + 200m",
+    "arquivo": "base1_original.geojson",
+    "cor": "#2196F3"
+  },
+  "base2_simples": {
+    "nome": "Base 2 - Simples",
+    "descricao": "1 filtro: buffer DER 200m",
+    "arquivo": "base2_simples.geojson",
+    "cor": "#FF9800"
+  },
+  "base3_filtrada": {
+    "nome": "Base 3 - Filtrada ✅",
+    "descricao": "3 filtros: highway + ref IS NULL + 200m",
+    "arquivo": "base3_filtrada.geojson",
+    "cor": "#4CAF50"
+  },
+  "malha_der": {
+    "nome": "Malha DER-SP",
+    "descricao": "Rodovias estaduais",
+    "arquivo": "malha_der.geojson",
+    "cor": "#D32F2F"
+  }
+}

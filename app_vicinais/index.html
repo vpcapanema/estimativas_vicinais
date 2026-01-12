@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Análise da rede de estradas vicinais do Estado de São Paulo">
+    <title>Estradas Vicinais SP - Análise Exploratória</title>
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+    <!-- NAVEGAÇÃO -->
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo">🛣️ Estradas Vicinais SP</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="objetivos.html">Objetivos</a></li>
+                <li><a href="dados.html">Dados</a></li>
+                <li><a href="metodologia.html">Metodologia</a></li>
+                <li><a href="resultados.html">Resultados</a></li>
+                <li><a href="conclusao.html">Conclusão</a></li>
+                <li><a href="mapas.html">Mapas</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero">
+        <h1>Estradas Vicinais do Estado de São Paulo</h1>
+        <p class="subtitle">Uma análise exploratória</p>
+        <p class="description">
+            Mapeamento e análise da rede de estradas vicinais paulistas utilizando dados do OpenStreetMap, 
+            com indicadores de densidade, extensão e cobertura territorial por município.
+        </p>
+        <a href="objetivos.html" class="btn">Explorar Estudo</a>
+    </header>
+
+    <!-- CONTEXTUALIZAÇÃO -->
+    <section class="container">
+        <h2>Contextualização</h2>
+        <p class="subtitle-section" style="font-size: 1.2rem; color: var(--text-light); margin-bottom: 2rem;">
+            Entendendo a infraestrutura rodoviária municipal paulista
+        </p>
+
+        <p>
+            As estradas vicinais representam a espinha dorsal da mobilidade rural no Estado de São Paulo, 
+            conectando áreas de produção agrícola, comunidades rurais e pequenos municípios. Diferentemente 
+            das rodovias estaduais e federais, estas vias são geralmente não pavimentadas e mantidas pelos 
+            municípios, desempenhando papel fundamental no escoamento da produção agrícola e no acesso a 
+            serviços essenciais.
+        </p>
+
+        <h4>📍 Por que estudar estradas vicinais?</h4>
+        <p>
+            A análise da rede de estradas vicinais permite identificar a capilaridade da infraestrutura 
+            rodoviária municipal, auxiliando no planejamento de investimentos, priorização de manutenção 
+            e formulação de políticas públicas de desenvolvimento rural e logística agrícola.
+        </p>
+
+        <p>
+            Este estudo mapeia e analisa a rede de estradas vicinais do Estado de São Paulo utilizando 
+            dados do OpenStreetMap, considerando:
+        </p>
+
+        <ul style="margin: 1rem 0 2rem 2rem; line-height: 2;">
+            <li><strong>Vias não classificadas (unclassified):</strong> estradas locais sem designação oficial</li>
+            <li><strong>Trilhas rurais (track):</strong> caminhos e estradas de terra em áreas rurais</li>
+            <li><strong>Vias sem sigla oficial:</strong> excluindo rodovias estaduais (SP) e federais (BR)</li>
+            <li><strong>Exclusão de sobreposições:</strong> removendo duplicações com a malha DER-SP</li>
+        </ul>
+
+        <p>
+            A análise contempla os 645 municípios paulistas, permitindo uma visão abrangente da 
+            distribuição territorial destas vias essenciais para o desenvolvimento regional.
+        </p>
+    </section>
+
+    <!-- VISÃO GERAL - NÚMEROS -->
+    <section class="container">
+        <h2>Visão Geral</h2>
+        <p class="subtitle-section" style="font-size: 1.2rem; color: var(--text-light); margin-bottom: 2rem;">
+            Números da rede de estradas vicinais
+        </p>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <span class="stat-number">213.165</span>
+                <span class="stat-label">km de vicinais</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">645</span>
+                <span class="stat-label">municípios analisados</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">168.667</span>
+                <span class="stat-label">segmentos viários</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">44,6M</span>
+                <span class="stat-label">habitantes (Censo 2022)</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- IMPORTÂNCIA DO ESTUDO -->
+    <section class="container">
+        <h2>Importância do Estudo</h2>
+        <p class="subtitle-section" style="font-size: 1.2rem; color: var(--text-light); margin-bottom: 2rem;">
+            Aplicações práticas desta análise
+        </p>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="icon">📊</div>
+                <h3>Planejamento Rural</h3>
+                <p>
+                    Identificar municípios com baixa densidade de vicinais para priorização de 
+                    investimentos em expansão e manutenção da infraestrutura rural.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon">🚜</div>
+                <h3>Logística Agrícola</h3>
+                <p>
+                    Avaliar a cobertura territorial das estradas vicinais para otimização do 
+                    escoamento da produção agrícola e acesso a insumos.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon">🗺️</div>
+                <h3>Cobertura Territorial</h3>
+                <p>
+                    Mapear a distribuição espacial das vicinais e identificar disparidades 
+                    regionais na oferta de infraestrutura rural.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon">🏘️</div>
+                <h3>Desenvolvimento Regional</h3>
+                <p>
+                    Analisar a relação entre infraestrutura vicinal e população rural para 
+                    promover acesso equitativo a serviços e mercados.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ESTRUTURA DO RELATÓRIO -->
+    <section class="container" style="background-color: var(--bg-white); padding: 3rem; border-radius: 10px; box-shadow: var(--shadow);">
+        <h2>Estrutura do Relatório</h2>
+        <p class="subtitle-section" style="font-size: 1.2rem; color: var(--text-light); margin-bottom: 2rem;">
+            Navegue pelas seções do estudo
+        </p>
+
+        <div class="report-structure">
+            <a href="objetivos.html" class="report-link">
+                <span class="link-icon">📎</span>
+                <div>
+                    <div class="link-title">Objetivos</div>
+                    <div class="link-description">Metas e questões que este estudo busca responder.</div>
+                </div>
+            </a>
+
+            <a href="dados.html" class="report-link">
+                <span class="link-icon">📁</span>
+                <div>
+                    <div class="link-title">Dados Utilizados</div>
+                    <div class="link-description">Fontes de dados e informações geográficas empregadas.</div>
+                </div>
+            </a>
+
+            <a href="metodologia.html" class="report-link">
+                <span class="link-icon">🔬</span>
+                <div>
+                    <div class="link-title">Metodologia</div>
+                    <div class="link-description">Procedimentos e critérios aplicados na análise.</div>
+                </div>
+            </a>
+
+            <a href="resultados.html" class="report-link">
+                <span class="link-icon">📊</span>
+                <div>
+                    <div class="link-title">Resultados</div>
+                    <div class="link-description">Indicadores e estatísticas calculadas.</div>
+                </div>
+            </a>
+
+            <a href="mapas.html" class="report-link">
+                <span class="link-icon">🗺️</span>
+                <div>
+                    <div class="link-title">Mapas</div>
+                    <div class="link-description">Visualizações cartográficas interativas.</div>
+                </div>
+            </a>
+        </div>
+
+        <div style="margin-top: 3rem; padding-top: 2rem; border-top: 2px solid var(--border-color);">
+            <h4>Sobre o Estudo</h4>
+            <p>
+                Análise da rede de estradas vicinais do Estado de São Paulo, desenvolvida 
+                com dados do OpenStreetMap, IBGE e DER/SP.
+            </p>
+
+            <h4 style="margin-top: 2rem;">Fontes de Dados</h4>
+            <p><strong>OpenStreetMap</strong> - Plataforma colaborativa de mapeamento global</p>
+            <p><strong>IBGE</strong> - Instituto Brasileiro de Geografia e Estatística</p>
+            <p><strong>DER/SP</strong> - Departamento de Estradas de Rodagem de São Paulo</p>
+
+            <h4 style="margin-top: 2rem;">Tecnologias</h4>
+            <p>Python, GeoPandas, Folium, Chart.js<br>HTML5, CSS3, JavaScript</p>
+
+            <p style="margin-top: 1.5rem; color: var(--text-light); font-size: 0.95rem;">
+                <strong>Janeiro 2026</strong> | Análise Geoespacial
+            </p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <p><strong>Estradas Vicinais SP</strong> — Uma análise exploratória</p>
+            <p>Dados: OpenStreetMap, DER-SP, IBGE | Desenvolvido com Python, GeoPandas, Folium e Chart.js</p>
+            <p style="margin-top: 1rem; font-size: 0.9rem;">📊 Análise Geoespacial 2026</p>
+        </div>
+    </footer>
+
+</body>
+</html>

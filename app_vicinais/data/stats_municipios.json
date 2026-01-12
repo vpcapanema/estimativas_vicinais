@@ -1,0 +1,3222 @@
+[
+  {
+    "municipio": "Adamantina",
+    "segmentos": 108,
+    "extensao_km": 125.31015788436308
+  },
+  {
+    "municipio": "Adolfo",
+    "segmentos": 29,
+    "extensao_km": 65.51080042990878
+  },
+  {
+    "municipio": "Aguaí",
+    "segmentos": 266,
+    "extensao_km": 364.47394370910143
+  },
+  {
+    "municipio": "Agudos",
+    "segmentos": 199,
+    "extensao_km": 348.194828793168
+  },
+  {
+    "municipio": "Alambari",
+    "segmentos": 55,
+    "extensao_km": 83.16191309997122
+  },
+  {
+    "municipio": "Alfredo Marcondes",
+    "segmentos": 37,
+    "extensao_km": 68.38992889611451
+  },
+  {
+    "municipio": "Altair",
+    "segmentos": 79,
+    "extensao_km": 152.89808754748051
+  },
+  {
+    "municipio": "Altinópolis",
+    "segmentos": 274,
+    "extensao_km": 448.47197345009283
+  },
+  {
+    "municipio": "Alto Alegre",
+    "segmentos": 136,
+    "extensao_km": 224.89627073322345
+  },
+  {
+    "municipio": "Alumínio",
+    "segmentos": 77,
+    "extensao_km": 57.24169154705994
+  },
+  {
+    "municipio": "Alvinlândia",
+    "segmentos": 45,
+    "extensao_km": 35.918385161159684
+  },
+  {
+    "municipio": "Americana",
+    "segmentos": 143,
+    "extensao_km": 102.31477555393472
+  },
+  {
+    "municipio": "Amparo",
+    "segmentos": 422,
+    "extensao_km": 397.86059641348515
+  },
+  {
+    "municipio": "Américo Brasiliense",
+    "segmentos": 191,
+    "extensao_km": 250.02065791280455
+  },
+  {
+    "municipio": "Américo de Campos",
+    "segmentos": 43,
+    "extensao_km": 131.98153280908076
+  },
+  {
+    "municipio": "Analândia",
+    "segmentos": 100,
+    "extensao_km": 147.26660244391263
+  },
+  {
+    "municipio": "Andradina",
+    "segmentos": 192,
+    "extensao_km": 364.9862833004734
+  },
+  {
+    "municipio": "Angatuba",
+    "segmentos": 170,
+    "extensao_km": 289.8358057890822
+  },
+  {
+    "municipio": "Anhembi",
+    "segmentos": 210,
+    "extensao_km": 291.3957256613558
+  },
+  {
+    "municipio": "Anhumas",
+    "segmentos": 106,
+    "extensao_km": 215.80284904521005
+  },
+  {
+    "municipio": "Aparecida",
+    "segmentos": 56,
+    "extensao_km": 79.65162824043539
+  },
+  {
+    "municipio": "Aparecida d'Oeste",
+    "segmentos": 43,
+    "extensao_km": 64.20820796312255
+  },
+  {
+    "municipio": "Apiaí",
+    "segmentos": 77,
+    "extensao_km": 190.52991188107958
+  },
+  {
+    "municipio": "Aramina",
+    "segmentos": 72,
+    "extensao_km": 106.69487413746171
+  },
+  {
+    "municipio": "Arandu",
+    "segmentos": 98,
+    "extensao_km": 148.46457892679538
+  },
+  {
+    "municipio": "Arapeí",
+    "segmentos": 77,
+    "extensao_km": 90.02098501066529
+  },
+  {
+    "municipio": "Araraquara",
+    "segmentos": 1231,
+    "extensao_km": 1861.8345463074465
+  },
+  {
+    "municipio": "Araras",
+    "segmentos": 359,
+    "extensao_km": 418.9645312468216
+  },
+  {
+    "municipio": "Araçariguama",
+    "segmentos": 192,
+    "extensao_km": 158.87888408404945
+  },
+  {
+    "municipio": "Araçatuba",
+    "segmentos": 316,
+    "extensao_km": 491.15562098841974
+  },
+  {
+    "municipio": "Araçoiaba da Serra",
+    "segmentos": 90,
+    "extensao_km": 77.8017204432003
+  },
+  {
+    "municipio": "Arco-Íris",
+    "segmentos": 43,
+    "extensao_km": 127.12489714619446
+  },
+  {
+    "municipio": "Arealva",
+    "segmentos": 202,
+    "extensao_km": 246.09806495376125
+  },
+  {
+    "municipio": "Areias",
+    "segmentos": 64,
+    "extensao_km": 115.08115032279774
+  },
+  {
+    "municipio": "Areiópolis",
+    "segmentos": 35,
+    "extensao_km": 63.54116615862523
+  },
+  {
+    "municipio": "Ariranha",
+    "segmentos": 74,
+    "extensao_km": 115.43098651868792
+  },
+  {
+    "municipio": "Artur Nogueira",
+    "segmentos": 157,
+    "extensao_km": 125.91302180431519
+  },
+  {
+    "municipio": "Arujá",
+    "segmentos": 99,
+    "extensao_km": 55.51818207154604
+  },
+  {
+    "municipio": "Aspásia",
+    "segmentos": 52,
+    "extensao_km": 81.14146556470874
+  },
+  {
+    "municipio": "Assis",
+    "segmentos": 1274,
+    "extensao_km": 1277.1387716565398
+  },
+  {
+    "municipio": "Atibaia",
+    "segmentos": 547,
+    "extensao_km": 420.4819261905098
+  },
+  {
+    "municipio": "Auriflama",
+    "segmentos": 58,
+    "extensao_km": 129.95664668917777
+  },
+  {
+    "municipio": "Avanhandava",
+    "segmentos": 113,
+    "extensao_km": 199.44788302061735
+  },
+  {
+    "municipio": "Avaré",
+    "segmentos": 538,
+    "extensao_km": 740.5397734808951
+  },
+  {
+    "municipio": "Avaí",
+    "segmentos": 70,
+    "extensao_km": 142.81757705952498
+  },
+  {
+    "municipio": "Bady Bassitt",
+    "segmentos": 83,
+    "extensao_km": 91.60481371877681
+  },
+  {
+    "municipio": "Balbinos",
+    "segmentos": 14,
+    "extensao_km": 35.20070504219188
+  },
+  {
+    "municipio": "Bananal",
+    "segmentos": 299,
+    "extensao_km": 393.88106882296773
+  },
+  {
+    "municipio": "Barbosa",
+    "segmentos": 102,
+    "extensao_km": 123.85174402636426
+  },
+  {
+    "municipio": "Bariri",
+    "segmentos": 1038,
+    "extensao_km": 1071.2376843563488
+  },
+  {
+    "municipio": "Barra Bonita",
+    "segmentos": 59,
+    "extensao_km": 94.83680053307052
+  },
+  {
+    "municipio": "Barra do Chapéu",
+    "segmentos": 42,
+    "extensao_km": 81.07495494087576
+  },
+  {
+    "municipio": "Barra do Turvo",
+    "segmentos": 90,
+    "extensao_km": 166.66313867236184
+  },
+  {
+    "municipio": "Barretos",
+    "segmentos": 957,
+    "extensao_km": 1279.5398563350825
+  },
+  {
+    "municipio": "Barrinha",
+    "segmentos": 77,
+    "extensao_km": 109.85946910785634
+  },
+  {
+    "municipio": "Barueri",
+    "segmentos": 55,
+    "extensao_km": 32.22810021608262
+  },
+  {
+    "municipio": "Barão de Antonina",
+    "segmentos": 41,
+    "extensao_km": 65.63545143412544
+  },
+  {
+    "municipio": "Bastos",
+    "segmentos": 51,
+    "extensao_km": 64.42884530412692
+  },
+  {
+    "municipio": "Batatais",
+    "segmentos": 335,
+    "extensao_km": 477.8310963042811
+  },
+  {
+    "municipio": "Bauru",
+    "segmentos": 282,
+    "extensao_km": 279.3044769393918
+  },
+  {
+    "municipio": "Bebedouro",
+    "segmentos": 244,
+    "extensao_km": 372.549199474534
+  },
+  {
+    "municipio": "Bento de Abreu",
+    "segmentos": 48,
+    "extensao_km": 67.55009186308673
+  },
+  {
+    "municipio": "Bernardino de Campos",
+    "segmentos": 90,
+    "extensao_km": 134.19784969699774
+  },
+  {
+    "municipio": "Bertioga",
+    "segmentos": 23,
+    "extensao_km": 38.69607096418913
+  },
+  {
+    "municipio": "Bilac",
+    "segmentos": 91,
+    "extensao_km": 150.25348154907047
+  },
+  {
+    "municipio": "Birigui",
+    "segmentos": 149,
+    "extensao_km": 189.26448442033666
+  },
+  {
+    "municipio": "Biritiba Mirim",
+    "segmentos": 291,
+    "extensao_km": 301.4054073639266
+  },
+  {
+    "municipio": "Boa Esperança do Sul",
+    "segmentos": 2308,
+    "extensao_km": 2641.1557327806436
+  },
+  {
+    "municipio": "Bocaina",
+    "segmentos": 259,
+    "extensao_km": 347.47140046219397
+  },
+  {
+    "municipio": "Bofete",
+    "segmentos": 191,
+    "extensao_km": 304.7177108867534
+  },
+  {
+    "municipio": "Boituva",
+    "segmentos": 123,
+    "extensao_km": 93.74612478351621
+  },
+  {
+    "municipio": "Bom Jesus dos Perdões",
+    "segmentos": 70,
+    "extensao_km": 72.30396689958663
+  },
+  {
+    "municipio": "Bom Sucesso de Itararé",
+    "segmentos": 15,
+    "extensao_km": 65.4220130250723
+  },
+  {
+    "municipio": "Boracéia",
+    "segmentos": 102,
+    "extensao_km": 126.70811527111695
+  },
+  {
+    "municipio": "Borborema",
+    "segmentos": 284,
+    "extensao_km": 350.9938379260009
+  },
+  {
+    "municipio": "Borebi",
+    "segmentos": 62,
+    "extensao_km": 147.7142792631265
+  },
+  {
+    "municipio": "Borá",
+    "segmentos": 26,
+    "extensao_km": 54.50757372505818
+  },
+  {
+    "municipio": "Botucatu",
+    "segmentos": 455,
+    "extensao_km": 561.2825729816891
+  },
+  {
+    "municipio": "Bragança Paulista",
+    "segmentos": 457,
+    "extensao_km": 347.2191433810708
+  },
+  {
+    "municipio": "Braúna",
+    "segmentos": 64,
+    "extensao_km": 145.8500606414134
+  },
+  {
+    "municipio": "Brejo Alegre",
+    "segmentos": 31,
+    "extensao_km": 47.69968893577688
+  },
+  {
+    "municipio": "Brodowski",
+    "segmentos": 132,
+    "extensao_km": 232.23963158881816
+  },
+  {
+    "municipio": "Brotas",
+    "segmentos": 381,
+    "extensao_km": 642.2473138960909
+  },
+  {
+    "municipio": "Buri",
+    "segmentos": 1325,
+    "extensao_km": 1347.8350517446704
+  },
+  {
+    "municipio": "Buritama",
+    "segmentos": 138,
+    "extensao_km": 171.44614343875992
+  },
+  {
+    "municipio": "Buritizal",
+    "segmentos": 175,
+    "extensao_km": 234.66900203556108
+  },
+  {
+    "municipio": "Bálsamo",
+    "segmentos": 35,
+    "extensao_km": 99.73298116841983
+  },
+  {
+    "municipio": "Cabreúva",
+    "segmentos": 192,
+    "extensao_km": 228.79774411889707
+  },
+  {
+    "municipio": "Cabrália Paulista",
+    "segmentos": 70,
+    "extensao_km": 127.48540878744014
+  },
+  {
+    "municipio": "Cachoeira Paulista",
+    "segmentos": 106,
+    "extensao_km": 149.45590610453428
+  },
+  {
+    "municipio": "Caconde",
+    "segmentos": 345,
+    "extensao_km": 333.16908061344014
+  },
+  {
+    "municipio": "Cafelândia",
+    "segmentos": 130,
+    "extensao_km": 251.09863212776622
+  },
+  {
+    "municipio": "Caiabu",
+    "segmentos": 54,
+    "extensao_km": 83.87399187365388
+  },
+  {
+    "municipio": "Caieiras",
+    "segmentos": 270,
+    "extensao_km": 258.76067818435996
+  },
+  {
+    "municipio": "Caiuá",
+    "segmentos": 129,
+    "extensao_km": 395.90669472673665
+  },
+  {
+    "municipio": "Cajamar",
+    "segmentos": 197,
+    "extensao_km": 219.98364896993235
+  },
+  {
+    "municipio": "Cajati",
+    "segmentos": 58,
+    "extensao_km": 89.17743649665883
+  },
+  {
+    "municipio": "Cajobi",
+    "segmentos": 127,
+    "extensao_km": 179.2199734946802
+  },
+  {
+    "municipio": "Cajuru",
+    "segmentos": 248,
+    "extensao_km": 335.47494418934303
+  },
+  {
+    "municipio": "Campina do Monte Alegre",
+    "segmentos": 38,
+    "extensao_km": 47.40434073380406
+  },
+  {
+    "municipio": "Campinas",
+    "segmentos": 1316,
+    "extensao_km": 897.5863521678114
+  },
+  {
+    "municipio": "Campo Limpo Paulista",
+    "segmentos": 64,
+    "extensao_km": 54.00025684768934
+  },
+  {
+    "municipio": "Campos Novos Paulista",
+    "segmentos": 248,
+    "extensao_km": 375.7734274277494
+  },
+  {
+    "municipio": "Campos do Jordão",
+    "segmentos": 260,
+    "extensao_km": 254.15070184359664
+  },
+  {
+    "municipio": "Cananéia",
+    "segmentos": 105,
+    "extensao_km": 116.52812286492815
+  },
+  {
+    "municipio": "Canas",
+    "segmentos": 18,
+    "extensao_km": 20.88481806880181
+  },
+  {
+    "municipio": "Canitar",
+    "segmentos": 10,
+    "extensao_km": 23.480154590158147
+  },
+  {
+    "municipio": "Capela do Alto",
+    "segmentos": 97,
+    "extensao_km": 88.59882176181826
+  },
+  {
+    "municipio": "Capivari",
+    "segmentos": 162,
+    "extensao_km": 270.64872589975965
+  },
+  {
+    "municipio": "Capão Bonito",
+    "segmentos": 2280,
+    "extensao_km": 1734.9513987758448
+  },
+  {
+    "municipio": "Caraguatatuba",
+    "segmentos": 81,
+    "extensao_km": 104.26855102092675
+  },
+  {
+    "municipio": "Carapicuíba",
+    "segmentos": 6,
+    "extensao_km": 2.1969242361980825
+  },
+  {
+    "municipio": "Cardoso",
+    "segmentos": 132,
+    "extensao_km": 183.8323627658515
+  },
+  {
+    "municipio": "Casa Branca",
+    "segmentos": 283,
+    "extensao_km": 495.54588660566577
+  },
+  {
+    "municipio": "Castilho",
+    "segmentos": 224,
+    "extensao_km": 389.1342897918689
+  },
+  {
+    "municipio": "Catanduva",
+    "segmentos": 1638,
+    "extensao_km": 1541.7602604811252
+  },
+  {
+    "municipio": "Catiguá",
+    "segmentos": 112,
+    "extensao_km": 175.19989090779322
+  },
+  {
+    "municipio": "Caçapava",
+    "segmentos": 355,
+    "extensao_km": 308.0106718547727
+  },
+  {
+    "municipio": "Cedral",
+    "segmentos": 113,
+    "extensao_km": 141.01118185382575
+  },
+  {
+    "municipio": "Cerqueira César",
+    "segmentos": 157,
+    "extensao_km": 234.42311441869185
+  },
+  {
+    "municipio": "Cerquilho",
+    "segmentos": 87,
+    "extensao_km": 102.16074281446379
+  },
+  {
+    "municipio": "Cesário Lange",
+    "segmentos": 176,
+    "extensao_km": 190.86627893999955
+  },
+  {
+    "municipio": "Charqueada",
+    "segmentos": 100,
+    "extensao_km": 148.6791455647816
+  },
+  {
+    "municipio": "Chavantes",
+    "segmentos": 40,
+    "extensao_km": 81.8524463892253
+  },
+  {
+    "municipio": "Clementina",
+    "segmentos": 46,
+    "extensao_km": 100.5812599146519
+  },
+  {
+    "municipio": "Colina",
+    "segmentos": 148,
+    "extensao_km": 237.09113849280473
+  },
+  {
+    "municipio": "Colômbia",
+    "segmentos": 151,
+    "extensao_km": 274.9517478043839
+  },
+  {
+    "municipio": "Conchal",
+    "segmentos": 138,
+    "extensao_km": 175.06917866111408
+  },
+  {
+    "municipio": "Conchas",
+    "segmentos": 153,
+    "extensao_km": 260.44371950560964
+  },
+  {
+    "municipio": "Cordeirópolis",
+    "segmentos": 121,
+    "extensao_km": 119.4915580288266
+  },
+  {
+    "municipio": "Coroados",
+    "segmentos": 80,
+    "extensao_km": 142.16283435265666
+  },
+  {
+    "municipio": "Coronel Macedo",
+    "segmentos": 59,
+    "extensao_km": 143.10829905183613
+  },
+  {
+    "municipio": "Corumbataí",
+    "segmentos": 98,
+    "extensao_km": 198.80475992410024
+  },
+  {
+    "municipio": "Cosmorama",
+    "segmentos": 1125,
+    "extensao_km": 737.4963729110602
+  },
+  {
+    "municipio": "Cosmópolis",
+    "segmentos": 202,
+    "extensao_km": 217.42936192328193
+  },
+  {
+    "municipio": "Cotia",
+    "segmentos": 217,
+    "extensao_km": 115.81740526180339
+  },
+  {
+    "municipio": "Cravinhos",
+    "segmentos": 171,
+    "extensao_km": 283.92063372327397
+  },
+  {
+    "municipio": "Cristais Paulista",
+    "segmentos": 311,
+    "extensao_km": 334.79224738093274
+  },
+  {
+    "municipio": "Cruzeiro",
+    "segmentos": 91,
+    "extensao_km": 130.78879106312377
+  },
+  {
+    "municipio": "Cruzália",
+    "segmentos": 69,
+    "extensao_km": 80.05363596516962
+  },
+  {
+    "municipio": "Cubatão",
+    "segmentos": 63,
+    "extensao_km": 62.42325036526862
+  },
+  {
+    "municipio": "Cunha",
+    "segmentos": 333,
+    "extensao_km": 548.058762327465
+  },
+  {
+    "municipio": "Cássia dos Coqueiros",
+    "segmentos": 69,
+    "extensao_km": 137.96701567248635
+  },
+  {
+    "municipio": "Cândido Mota",
+    "segmentos": 474,
+    "extensao_km": 643.134705225572
+  },
+  {
+    "municipio": "Cândido Rodrigues",
+    "segmentos": 87,
+    "extensao_km": 82.77631218055859
+  },
+  {
+    "municipio": "Descalvado",
+    "segmentos": 565,
+    "extensao_km": 875.1801165306625
+  },
+  {
+    "municipio": "Diadema",
+    "segmentos": 8,
+    "extensao_km": 4.035914784076436
+  },
+  {
+    "municipio": "Dirce Reis",
+    "segmentos": 15,
+    "extensao_km": 23.118900523362424
+  },
+  {
+    "municipio": "Divinolândia",
+    "segmentos": 145,
+    "extensao_km": 138.7245754337412
+  },
+  {
+    "municipio": "Dobrada",
+    "segmentos": 97,
+    "extensao_km": 170.35764792038245
+  },
+  {
+    "municipio": "Dois Córregos",
+    "segmentos": 221,
+    "extensao_km": 410.6064223413729
+  },
+  {
+    "municipio": "Dolcinópolis",
+    "segmentos": 20,
+    "extensao_km": 34.42518622394051
+  },
+  {
+    "municipio": "Dourado",
+    "segmentos": 87,
+    "extensao_km": 110.04801201891907
+  },
+  {
+    "municipio": "Dracena",
+    "segmentos": 111,
+    "extensao_km": 184.57127553394776
+  },
+  {
+    "municipio": "Duartina",
+    "segmentos": 106,
+    "extensao_km": 157.06439047535324
+  },
+  {
+    "municipio": "Dumont",
+    "segmentos": 39,
+    "extensao_km": 74.22571472796832
+  },
+  {
+    "municipio": "Echaporã",
+    "segmentos": 101,
+    "extensao_km": 210.10115637592045
+  },
+  {
+    "municipio": "Eldorado",
+    "segmentos": 82,
+    "extensao_km": 171.84067490747287
+  },
+  {
+    "municipio": "Elias Fausto",
+    "segmentos": 112,
+    "extensao_km": 127.1743163893175
+  },
+  {
+    "municipio": "Elisiário",
+    "segmentos": 111,
+    "extensao_km": 159.11849029654803
+  },
+  {
+    "municipio": "Embaúba",
+    "segmentos": 41,
+    "extensao_km": 54.54965617272826
+  },
+  {
+    "municipio": "Embu das Artes",
+    "segmentos": 39,
+    "extensao_km": 19.269437504841292
+  },
+  {
+    "municipio": "Embu-Guaçu",
+    "segmentos": 71,
+    "extensao_km": 43.766173616319264
+  },
+  {
+    "municipio": "Emilianópolis",
+    "segmentos": 27,
+    "extensao_km": 73.95536882427866
+  },
+  {
+    "municipio": "Engenheiro Coelho",
+    "segmentos": 48,
+    "extensao_km": 50.58863446093928
+  },
+  {
+    "municipio": "Espírito Santo do Pinhal",
+    "segmentos": 287,
+    "extensao_km": 338.2689231300101
+  },
+  {
+    "municipio": "Espírito Santo do Turvo",
+    "segmentos": 87,
+    "extensao_km": 163.1140556340129
+  },
+  {
+    "municipio": "Estiva Gerbi",
+    "segmentos": 59,
+    "extensao_km": 66.36682341235408
+  },
+  {
+    "municipio": "Estrela d'Oeste",
+    "segmentos": 68,
+    "extensao_km": 110.36079116740417
+  },
+  {
+    "municipio": "Estrela do Norte",
+    "segmentos": 83,
+    "extensao_km": 133.73293104656358
+  },
+  {
+    "municipio": "Euclides da Cunha Paulista",
+    "segmentos": 106,
+    "extensao_km": 285.628331618329
+  },
+  {
+    "municipio": "Fartura",
+    "segmentos": 102,
+    "extensao_km": 218.50753487022354
+  },
+  {
+    "municipio": "Fernando Prestes",
+    "segmentos": 66,
+    "extensao_km": 116.9061963203322
+  },
+  {
+    "municipio": "Fernandópolis",
+    "segmentos": 204,
+    "extensao_km": 284.98150194742936
+  },
+  {
+    "municipio": "Fernão",
+    "segmentos": 41,
+    "extensao_km": 56.33985076815801
+  },
+  {
+    "municipio": "Ferraz de Vasconcelos",
+    "segmentos": 15,
+    "extensao_km": 7.184019889287576
+  },
+  {
+    "municipio": "Flora Rica",
+    "segmentos": 20,
+    "extensao_km": 88.66272941562477
+  },
+  {
+    "municipio": "Floreal",
+    "segmentos": 40,
+    "extensao_km": 92.87306307609452
+  },
+  {
+    "municipio": "Florínea",
+    "segmentos": 79,
+    "extensao_km": 110.98049927103891
+  },
+  {
+    "municipio": "Flórida Paulista",
+    "segmentos": 59,
+    "extensao_km": 108.89708501640229
+  },
+  {
+    "municipio": "Franca",
+    "segmentos": 280,
+    "extensao_km": 288.68304567953925
+  },
+  {
+    "municipio": "Francisco Morato",
+    "segmentos": 50,
+    "extensao_km": 33.972755064358445
+  },
+  {
+    "municipio": "Franco da Rocha",
+    "segmentos": 142,
+    "extensao_km": 138.45729053684474
+  },
+  {
+    "municipio": "Gabriel Monteiro",
+    "segmentos": 34,
+    "extensao_km": 82.7504547962482
+  },
+  {
+    "municipio": "Garça",
+    "segmentos": 232,
+    "extensao_km": 224.18689536114377
+  },
+  {
+    "municipio": "Gastão Vidigal",
+    "segmentos": 60,
+    "extensao_km": 103.07866192946831
+  },
+  {
+    "municipio": "Gavião Peixoto",
+    "segmentos": 90,
+    "extensao_km": 150.09911077437928
+  },
+  {
+    "municipio": "General Salgado",
+    "segmentos": 100,
+    "extensao_km": 182.21820388735188
+  },
+  {
+    "municipio": "Getulina",
+    "segmentos": 135,
+    "extensao_km": 249.54117036941375
+  },
+  {
+    "municipio": "Glicério",
+    "segmentos": 81,
+    "extensao_km": 149.3470899319186
+  },
+  {
+    "municipio": "Guaimbê",
+    "segmentos": 62,
+    "extensao_km": 89.26301710005755
+  },
+  {
+    "municipio": "Guaiçara",
+    "segmentos": 59,
+    "extensao_km": 128.41476295295712
+  },
+  {
+    "municipio": "Guapiara",
+    "segmentos": 102,
+    "extensao_km": 98.93346018830405
+  },
+  {
+    "municipio": "Guapiaçu",
+    "segmentos": 188,
+    "extensao_km": 246.373129004628
+  },
+  {
+    "municipio": "Guaraci",
+    "segmentos": 158,
+    "extensao_km": 235.22644944077015
+  },
+  {
+    "municipio": "Guarani d'Oeste",
+    "segmentos": 13,
+    "extensao_km": 34.41063931431011
+  },
+  {
+    "municipio": "Guarantã",
+    "segmentos": 88,
+    "extensao_km": 167.17614471912916
+  },
+  {
+    "municipio": "Guararapes",
+    "segmentos": 527,
+    "extensao_km": 805.4164939254093
+  },
+  {
+    "municipio": "Guararema",
+    "segmentos": 238,
+    "extensao_km": 226.8209272019209
+  },
+  {
+    "municipio": "Guaratinguetá",
+    "segmentos": 375,
+    "extensao_km": 420.3709451532973
+  },
+  {
+    "municipio": "Guaraçaí",
+    "segmentos": 59,
+    "extensao_km": 176.82921248105527
+  },
+  {
+    "municipio": "Guareí",
+    "segmentos": 184,
+    "extensao_km": 307.2040830118651
+  },
+  {
+    "municipio": "Guariba",
+    "segmentos": 170,
+    "extensao_km": 283.64121894228515
+  },
+  {
+    "municipio": "Guarujá",
+    "segmentos": 31,
+    "extensao_km": 25.909204552937666
+  },
+  {
+    "municipio": "Guarulhos",
+    "segmentos": 205,
+    "extensao_km": 136.985687508228
+  },
+  {
+    "municipio": "Guará",
+    "segmentos": 581,
+    "extensao_km": 665.886621787147
+  },
+  {
+    "municipio": "Guatapará",
+    "segmentos": 182,
+    "extensao_km": 292.5974478603384
+  },
+  {
+    "municipio": "Guaíra",
+    "segmentos": 523,
+    "extensao_km": 818.3998131804191
+  },
+  {
+    "municipio": "Guzolândia",
+    "segmentos": 44,
+    "extensao_km": 62.812864938721226
+  },
+  {
+    "municipio": "Gália",
+    "segmentos": 59,
+    "extensao_km": 102.38192158016021
+  },
+  {
+    "municipio": "Herculândia",
+    "segmentos": 246,
+    "extensao_km": 268.91581465671584
+  },
+  {
+    "municipio": "Holambra",
+    "segmentos": 165,
+    "extensao_km": 127.9226291344026
+  },
+  {
+    "municipio": "Hortolândia",
+    "segmentos": 23,
+    "extensao_km": 15.099548026625765
+  },
+  {
+    "municipio": "Iacanga",
+    "segmentos": 138,
+    "extensao_km": 216.23676802799037
+  },
+  {
+    "municipio": "Iacri",
+    "segmentos": 57,
+    "extensao_km": 114.48029453636886
+  },
+  {
+    "municipio": "Iaras",
+    "segmentos": 99,
+    "extensao_km": 175.85750597902668
+  },
+  {
+    "municipio": "Ibaté",
+    "segmentos": 527,
+    "extensao_km": 604.8729217579465
+  },
+  {
+    "municipio": "Ibirarema",
+    "segmentos": 121,
+    "extensao_km": 221.40567978777747
+  },
+  {
+    "municipio": "Ibirá",
+    "segmentos": 106,
+    "extensao_km": 149.20584535330974
+  },
+  {
+    "municipio": "Ibitinga",
+    "segmentos": 715,
+    "extensao_km": 751.6992079744168
+  },
+  {
+    "municipio": "Ibiúna",
+    "segmentos": 884,
+    "extensao_km": 695.3329508534285
+  },
+  {
+    "municipio": "Icém",
+    "segmentos": 39,
+    "extensao_km": 58.56567462768187
+  },
+  {
+    "municipio": "Iepê",
+    "segmentos": 109,
+    "extensao_km": 224.19831131202707
+  },
+  {
+    "municipio": "Igarapava",
+    "segmentos": 144,
+    "extensao_km": 242.074854614701
+  },
+  {
+    "municipio": "Igaratá",
+    "segmentos": 198,
+    "extensao_km": 235.67825023818406
+  },
+  {
+    "municipio": "Igaraçu do Tietê",
+    "segmentos": 39,
+    "extensao_km": 40.950540459613784
+  },
+  {
+    "municipio": "Iguape",
+    "segmentos": 166,
+    "extensao_km": 275.63931470024477
+  },
+  {
+    "municipio": "Ilha Comprida",
+    "segmentos": 84,
+    "extensao_km": 43.80036348836803
+  },
+  {
+    "municipio": "Ilha Solteira",
+    "segmentos": 135,
+    "extensao_km": 174.8439559281097
+  },
+  {
+    "municipio": "Ilhabela",
+    "segmentos": 13,
+    "extensao_km": 22.37840009376042
+  },
+  {
+    "municipio": "Indaiatuba",
+    "segmentos": 228,
+    "extensao_km": 185.64341518430763
+  },
+  {
+    "municipio": "Indiana",
+    "segmentos": 31,
+    "extensao_km": 35.17741997241308
+  },
+  {
+    "municipio": "Indiaporã",
+    "segmentos": 60,
+    "extensao_km": 76.16281335012606
+  },
+  {
+    "municipio": "Inúbia Paulista",
+    "segmentos": 23,
+    "extensao_km": 34.464726147374
+  },
+  {
+    "municipio": "Ipaussu",
+    "segmentos": 75,
+    "extensao_km": 129.40213799402648
+  },
+  {
+    "municipio": "Iperó",
+    "segmentos": 243,
+    "extensao_km": 206.95376017870407
+  },
+  {
+    "municipio": "Ipeúna",
+    "segmentos": 50,
+    "extensao_km": 91.67762558520425
+  },
+  {
+    "municipio": "Ipiguá",
+    "segmentos": 72,
+    "extensao_km": 87.70930917870139
+  },
+  {
+    "municipio": "Iporanga",
+    "segmentos": 61,
+    "extensao_km": 115.09295082989988
+  },
+  {
+    "municipio": "Ipuã",
+    "segmentos": 2296,
+    "extensao_km": 2512.626583431397
+  },
+  {
+    "municipio": "Iracemápolis",
+    "segmentos": 39,
+    "extensao_km": 67.98358110512979
+  },
+  {
+    "municipio": "Irapuru",
+    "segmentos": 67,
+    "extensao_km": 131.04266535250693
+  },
+  {
+    "municipio": "Irapuã",
+    "segmentos": 72,
+    "extensao_km": 140.61870313302973
+  },
+  {
+    "municipio": "Itaberá",
+    "segmentos": 204,
+    "extensao_km": 374.71354203361403
+  },
+  {
+    "municipio": "Itajobi",
+    "segmentos": 388,
+    "extensao_km": 449.9408383882373
+  },
+  {
+    "municipio": "Itaju",
+    "segmentos": 496,
+    "extensao_km": 493.78193972146096
+  },
+  {
+    "municipio": "Itanhaém",
+    "segmentos": 48,
+    "extensao_km": 70.65450677011788
+  },
+  {
+    "municipio": "Itaoca",
+    "segmentos": 19,
+    "extensao_km": 37.364910167535236
+  },
+  {
+    "municipio": "Itapecerica da Serra",
+    "segmentos": 160,
+    "extensao_km": 87.64034730445705
+  },
+  {
+    "municipio": "Itapetininga",
+    "segmentos": 538,
+    "extensao_km": 728.0732703339933
+  },
+  {
+    "municipio": "Itapeva",
+    "segmentos": 354,
+    "extensao_km": 579.2118127372515
+  },
+  {
+    "municipio": "Itapevi",
+    "segmentos": 54,
+    "extensao_km": 32.91419840221297
+  },
+  {
+    "municipio": "Itapira",
+    "segmentos": 257,
+    "extensao_km": 256.05635752414105
+  },
+  {
+    "municipio": "Itapirapuã Paulista",
+    "segmentos": 30,
+    "extensao_km": 97.91816211147416
+  },
+  {
+    "municipio": "Itaporanga",
+    "segmentos": 150,
+    "extensao_km": 228.66107074826482
+  },
+  {
+    "municipio": "Itapura",
+    "segmentos": 23,
+    "extensao_km": 54.62215669299139
+  },
+  {
+    "municipio": "Itapuí",
+    "segmentos": 61,
+    "extensao_km": 83.49468548044159
+  },
+  {
+    "municipio": "Itaquaquecetuba",
+    "segmentos": 79,
+    "extensao_km": 37.72901250909771
+  },
+  {
+    "municipio": "Itararé",
+    "segmentos": 148,
+    "extensao_km": 321.1757798114781
+  },
+  {
+    "municipio": "Itariri",
+    "segmentos": 47,
+    "extensao_km": 31.355311226743993
+  },
+  {
+    "municipio": "Itatiba",
+    "segmentos": 233,
+    "extensao_km": 163.9928047981232
+  },
+  {
+    "municipio": "Itatinga",
+    "segmentos": 130,
+    "extensao_km": 240.61115114967916
+  },
+  {
+    "municipio": "Itaí",
+    "segmentos": 798,
+    "extensao_km": 1045.022220323654
+  },
+  {
+    "municipio": "Itirapina",
+    "segmentos": 255,
+    "extensao_km": 395.00532980868707
+  },
+  {
+    "municipio": "Itirapuã",
+    "segmentos": 54,
+    "extensao_km": 56.86762805090336
+  },
+  {
+    "municipio": "Itobi",
+    "segmentos": 69,
+    "extensao_km": 96.57415673283293
+  },
+  {
+    "municipio": "Itu",
+    "segmentos": 375,
+    "extensao_km": 305.7682758451655
+  },
+  {
+    "municipio": "Itupeva",
+    "segmentos": 240,
+    "extensao_km": 161.95054535923995
+  },
+  {
+    "municipio": "Ituverava",
+    "segmentos": 1186,
+    "extensao_km": 1366.3696453269038
+  },
+  {
+    "municipio": "Itápolis",
+    "segmentos": 847,
+    "extensao_km": 946.4049616095184
+  },
+  {
+    "municipio": "Jaborandi",
+    "segmentos": 39,
+    "extensao_km": 98.28973852932612
+  },
+  {
+    "municipio": "Jaboticabal",
+    "segmentos": 326,
+    "extensao_km": 563.7981541744365
+  },
+  {
+    "municipio": "Jacareí",
+    "segmentos": 307,
+    "extensao_km": 287.2250473356184
+  },
+  {
+    "municipio": "Jaci",
+    "segmentos": 257,
+    "extensao_km": 279.69126088090894
+  },
+  {
+    "municipio": "Jacupiranga",
+    "segmentos": 162,
+    "extensao_km": 277.3185963533935
+  },
+  {
+    "municipio": "Jaguariúna",
+    "segmentos": 308,
+    "extensao_km": 241.08307415415928
+  },
+  {
+    "municipio": "Jales",
+    "segmentos": 135,
+    "extensao_km": 169.6205884507362
+  },
+  {
+    "municipio": "Jambeiro",
+    "segmentos": 100,
+    "extensao_km": 130.1198277440431
+  },
+  {
+    "municipio": "Jandira",
+    "segmentos": 24,
+    "extensao_km": 11.0837821134419
+  },
+  {
+    "municipio": "Jardinópolis",
+    "segmentos": 197,
+    "extensao_km": 294.14210544725404
+  },
+  {
+    "municipio": "Jarinu",
+    "segmentos": 184,
+    "extensao_km": 136.35885639751385
+  },
+  {
+    "municipio": "Jaú",
+    "segmentos": 327,
+    "extensao_km": 523.4702394472545
+  },
+  {
+    "municipio": "Jeriquara",
+    "segmentos": 109,
+    "extensao_km": 135.26020051867422
+  },
+  {
+    "municipio": "Joanópolis",
+    "segmentos": 226,
+    "extensao_km": 238.97343297165125
+  },
+  {
+    "municipio": "José Bonifácio",
+    "segmentos": 237,
+    "extensao_km": 348.77022133145203
+  },
+  {
+    "municipio": "João Ramalho",
+    "segmentos": 55,
+    "extensao_km": 134.11913058646826
+  },
+  {
+    "municipio": "Jumirim",
+    "segmentos": 64,
+    "extensao_km": 64.09368062175457
+  },
+  {
+    "municipio": "Jundiaí",
+    "segmentos": 526,
+    "extensao_km": 390.8145154869722
+  },
+  {
+    "municipio": "Junqueirópolis",
+    "segmentos": 129,
+    "extensao_km": 247.77697078858645
+  },
+  {
+    "municipio": "Juquitiba",
+    "segmentos": 332,
+    "extensao_km": 397.70709581959704
+  },
+  {
+    "municipio": "Juquiá",
+    "segmentos": 94,
+    "extensao_km": 231.25207716759394
+  },
+  {
+    "municipio": "Júlio Mesquita",
+    "segmentos": 25,
+    "extensao_km": 38.96799028107928
+  },
+  {
+    "municipio": "Lagoinha",
+    "segmentos": 109,
+    "extensao_km": 153.37069201171946
+  },
+  {
+    "municipio": "Laranjal Paulista",
+    "segmentos": 1012,
+    "extensao_km": 676.2473875689242
+  },
+  {
+    "municipio": "Lavrinhas",
+    "segmentos": 55,
+    "extensao_km": 81.70725756139919
+  },
+  {
+    "municipio": "Lavínia",
+    "segmentos": 43,
+    "extensao_km": 140.42798440528358
+  },
+  {
+    "municipio": "Leme",
+    "segmentos": 293,
+    "extensao_km": 313.04782861107276
+  },
+  {
+    "municipio": "Lençóis Paulista",
+    "segmentos": 296,
+    "extensao_km": 504.7896744993777
+  },
+  {
+    "municipio": "Limeira",
+    "segmentos": 463,
+    "extensao_km": 424.0599424137544
+  },
+  {
+    "municipio": "Lindóia",
+    "segmentos": 20,
+    "extensao_km": 18.22694456233395
+  },
+  {
+    "municipio": "Lins",
+    "segmentos": 178,
+    "extensao_km": 301.0993460294059
+  },
+  {
+    "municipio": "Lorena",
+    "segmentos": 137,
+    "extensao_km": 191.9786190857753
+  },
+  {
+    "municipio": "Lourdes",
+    "segmentos": 35,
+    "extensao_km": 47.68318958209524
+  },
+  {
+    "municipio": "Louveira",
+    "segmentos": 58,
+    "extensao_km": 32.90628621868752
+  },
+  {
+    "municipio": "Lucianópolis",
+    "segmentos": 43,
+    "extensao_km": 101.17315721794878
+  },
+  {
+    "municipio": "Lucélia",
+    "segmentos": 79,
+    "extensao_km": 99.69868058436961
+  },
+  {
+    "municipio": "Luiziânia",
+    "segmentos": 41,
+    "extensao_km": 71.82132563001349
+  },
+  {
+    "municipio": "Lupércio",
+    "segmentos": 124,
+    "extensao_km": 119.9608790506454
+  },
+  {
+    "municipio": "Lutécia",
+    "segmentos": 190,
+    "extensao_km": 314.8335522581479
+  },
+  {
+    "municipio": "Luís Antônio",
+    "segmentos": 102,
+    "extensao_km": 226.00805371754817
+  },
+  {
+    "municipio": "Macatuba",
+    "segmentos": 102,
+    "extensao_km": 142.56746348001053
+  },
+  {
+    "municipio": "Macaubal",
+    "segmentos": 40,
+    "extensao_km": 134.04005552985856
+  },
+  {
+    "municipio": "Macedônia",
+    "segmentos": 65,
+    "extensao_km": 112.10017634492348
+  },
+  {
+    "municipio": "Magda",
+    "segmentos": 56,
+    "extensao_km": 126.67512619135081
+  },
+  {
+    "municipio": "Mairinque",
+    "segmentos": 166,
+    "extensao_km": 110.06751614780765
+  },
+  {
+    "municipio": "Mairiporã",
+    "segmentos": 234,
+    "extensao_km": 176.3202341156821
+  },
+  {
+    "municipio": "Manduri",
+    "segmentos": 37,
+    "extensao_km": 48.256640371052995
+  },
+  {
+    "municipio": "Marabá Paulista",
+    "segmentos": 199,
+    "extensao_km": 401.07431239908635
+  },
+  {
+    "municipio": "Maracaí",
+    "segmentos": 287,
+    "extensao_km": 487.66537407266014
+  },
+  {
+    "municipio": "Marapoama",
+    "segmentos": 64,
+    "extensao_km": 105.89075332209933
+  },
+  {
+    "municipio": "Marinópolis",
+    "segmentos": 23,
+    "extensao_km": 23.371485437671197
+  },
+  {
+    "municipio": "Mariápolis",
+    "segmentos": 31,
+    "extensao_km": 43.98081487225052
+  },
+  {
+    "municipio": "Martinópolis",
+    "segmentos": 154,
+    "extensao_km": 357.62238108866495
+  },
+  {
+    "municipio": "Marília",
+    "segmentos": 608,
+    "extensao_km": 514.8649148329746
+  },
+  {
+    "municipio": "Matão",
+    "segmentos": 251,
+    "extensao_km": 389.785232926199
+  },
+  {
+    "municipio": "Mauá",
+    "segmentos": 30,
+    "extensao_km": 19.678375033579762
+  },
+  {
+    "municipio": "Mendonça",
+    "segmentos": 86,
+    "extensao_km": 96.58064973618187
+  },
+  {
+    "municipio": "Meridiano",
+    "segmentos": 42,
+    "extensao_km": 68.21830433455806
+  },
+  {
+    "municipio": "Mesópolis",
+    "segmentos": 28,
+    "extensao_km": 50.425410262304965
+  },
+  {
+    "municipio": "Miguelópolis",
+    "segmentos": 317,
+    "extensao_km": 557.9599657770918
+  },
+  {
+    "municipio": "Mineiros do Tietê",
+    "segmentos": 85,
+    "extensao_km": 134.45357821266273
+  },
+  {
+    "municipio": "Mira Estrela",
+    "segmentos": 47,
+    "extensao_km": 48.979904880239424
+  },
+  {
+    "municipio": "Miracatu",
+    "segmentos": 168,
+    "extensao_km": 286.90090721811544
+  },
+  {
+    "municipio": "Mirandópolis",
+    "segmentos": 238,
+    "extensao_km": 420.27399844955477
+  },
+  {
+    "municipio": "Mirante do Paranapanema",
+    "segmentos": 239,
+    "extensao_km": 508.72121336426693
+  },
+  {
+    "municipio": "Mirassol",
+    "segmentos": 181,
+    "extensao_km": 202.85959055568853
+  },
+  {
+    "municipio": "Mirassolândia",
+    "segmentos": 22,
+    "extensao_km": 79.42965666929459
+  },
+  {
+    "municipio": "Mococa",
+    "segmentos": 265,
+    "extensao_km": 355.1079778839203
+  },
+  {
+    "municipio": "Mogi Guaçu",
+    "segmentos": 444,
+    "extensao_km": 542.1434106603112
+  },
+  {
+    "municipio": "Mogi Mirim",
+    "segmentos": 323,
+    "extensao_km": 390.001233699086
+  },
+  {
+    "municipio": "Mogi das Cruzes",
+    "segmentos": 736,
+    "extensao_km": 596.7892602644445
+  },
+  {
+    "municipio": "Mombuca",
+    "segmentos": 144,
+    "extensao_km": 164.35526974498185
+  },
+  {
+    "municipio": "Mongaguá",
+    "segmentos": 4,
+    "extensao_km": 3.285369126207373
+  },
+  {
+    "municipio": "Monte Alegre do Sul",
+    "segmentos": 106,
+    "extensao_km": 80.68108143804207
+  },
+  {
+    "municipio": "Monte Alto",
+    "segmentos": 182,
+    "extensao_km": 245.84327640733085
+  },
+  {
+    "municipio": "Monte Aprazível",
+    "segmentos": 84,
+    "extensao_km": 222.91721645535708
+  },
+  {
+    "municipio": "Monte Azul Paulista",
+    "segmentos": 133,
+    "extensao_km": 173.94638664268854
+  },
+  {
+    "municipio": "Monte Castelo",
+    "segmentos": 46,
+    "extensao_km": 129.13063811278198
+  },
+  {
+    "municipio": "Monte Mor",
+    "segmentos": 125,
+    "extensao_km": 159.88542408248708
+  },
+  {
+    "municipio": "Monteiro Lobato",
+    "segmentos": 141,
+    "extensao_km": 237.86045466788005
+  },
+  {
+    "municipio": "Monções",
+    "segmentos": 18,
+    "extensao_km": 50.773458727629446
+  },
+  {
+    "municipio": "Morro Agudo",
+    "segmentos": 247,
+    "extensao_km": 573.4795774947529
+  },
+  {
+    "municipio": "Morungaba",
+    "segmentos": 168,
+    "extensao_km": 167.09756976693356
+  },
+  {
+    "municipio": "Motuca",
+    "segmentos": 135,
+    "extensao_km": 242.7578755873367
+  },
+  {
+    "municipio": "Murutinga do Sul",
+    "segmentos": 116,
+    "extensao_km": 204.65887000747438
+  },
+  {
+    "municipio": "Nantes",
+    "segmentos": 31,
+    "extensao_km": 78.3954172477239
+  },
+  {
+    "municipio": "Narandiba",
+    "segmentos": 245,
+    "extensao_km": 416.8743342539674
+  },
+  {
+    "municipio": "Natividade da Serra",
+    "segmentos": 158,
+    "extensao_km": 396.1627768518448
+  },
+  {
+    "municipio": "Nazaré Paulista",
+    "segmentos": 337,
+    "extensao_km": 383.6868124588563
+  },
+  {
+    "municipio": "Neves Paulista",
+    "segmentos": 113,
+    "extensao_km": 185.03846074183684
+  },
+  {
+    "municipio": "Nhandeara",
+    "segmentos": 31,
+    "extensao_km": 135.72942407594977
+  },
+  {
+    "municipio": "Nipoã",
+    "segmentos": 58,
+    "extensao_km": 82.2843603344593
+  },
+  {
+    "municipio": "Nova Aliança",
+    "segmentos": 111,
+    "extensao_km": 125.42221257976017
+  },
+  {
+    "municipio": "Nova Campina",
+    "segmentos": 147,
+    "extensao_km": 290.5533799944753
+  },
+  {
+    "municipio": "Nova Canaã Paulista",
+    "segmentos": 33,
+    "extensao_km": 80.55950085431934
+  },
+  {
+    "municipio": "Nova Castilho",
+    "segmentos": 34,
+    "extensao_km": 58.83689488713571
+  },
+  {
+    "municipio": "Nova Europa",
+    "segmentos": 89,
+    "extensao_km": 157.33474797461886
+  },
+  {
+    "municipio": "Nova Granada",
+    "segmentos": 304,
+    "extensao_km": 406.20157003799704
+  },
+  {
+    "municipio": "Nova Guataporanga",
+    "segmentos": 9,
+    "extensao_km": 24.603759475527863
+  },
+  {
+    "municipio": "Nova Independência",
+    "segmentos": 43,
+    "extensao_km": 78.04857337745763
+  },
+  {
+    "municipio": "Nova Luzitânia",
+    "segmentos": 27,
+    "extensao_km": 31.28116145670404
+  },
+  {
+    "municipio": "Nova Odessa",
+    "segmentos": 57,
+    "extensao_km": 49.00288427552748
+  },
+  {
+    "municipio": "Novais",
+    "segmentos": 122,
+    "extensao_km": 143.50914522406066
+  },
+  {
+    "municipio": "Novo Horizonte",
+    "segmentos": 348,
+    "extensao_km": 502.37160235050493
+  },
+  {
+    "municipio": "Nuporanga",
+    "segmentos": 205,
+    "extensao_km": 339.18906260190323
+  },
+  {
+    "municipio": "Ocauçu",
+    "segmentos": 208,
+    "extensao_km": 233.9907313460357
+  },
+  {
+    "municipio": "Olímpia",
+    "segmentos": 272,
+    "extensao_km": 411.5355003454242
+  },
+  {
+    "municipio": "Onda Verde",
+    "segmentos": 210,
+    "extensao_km": 305.89709200810984
+  },
+  {
+    "municipio": "Oriente",
+    "segmentos": 97,
+    "extensao_km": 120.56480793612808
+  },
+  {
+    "municipio": "Orindiúva",
+    "segmentos": 57,
+    "extensao_km": 104.88524640299273
+  },
+  {
+    "municipio": "Orlândia",
+    "segmentos": 157,
+    "extensao_km": 299.19701464087467
+  },
+  {
+    "municipio": "Osasco",
+    "segmentos": 22,
+    "extensao_km": 15.223503899246326
+  },
+  {
+    "municipio": "Oscar Bressane",
+    "segmentos": 52,
+    "extensao_km": 103.6614847261942
+  },
+  {
+    "municipio": "Osvaldo Cruz",
+    "segmentos": 125,
+    "extensao_km": 141.72393107165223
+  },
+  {
+    "municipio": "Ourinhos",
+    "segmentos": 96,
+    "extensao_km": 123.41223686165216
+  },
+  {
+    "municipio": "Ouro Verde",
+    "segmentos": 24,
+    "extensao_km": 66.27445132512804
+  },
+  {
+    "municipio": "Ouroeste",
+    "segmentos": 66,
+    "extensao_km": 105.50948230797427
+  },
+  {
+    "municipio": "Pacaembu",
+    "segmentos": 65,
+    "extensao_km": 165.54725596682377
+  },
+  {
+    "municipio": "Palestina",
+    "segmentos": 500,
+    "extensao_km": 667.7649443229486
+  },
+  {
+    "municipio": "Palmares Paulista",
+    "segmentos": 124,
+    "extensao_km": 162.06857410024995
+  },
+  {
+    "municipio": "Palmeira d'Oeste",
+    "segmentos": 63,
+    "extensao_km": 102.57241991252101
+  },
+  {
+    "municipio": "Palmital",
+    "segmentos": 382,
+    "extensao_km": 544.8726505127498
+  },
+  {
+    "municipio": "Panorama",
+    "segmentos": 306,
+    "extensao_km": 481.5635953495434
+  },
+  {
+    "municipio": "Paraguaçu Paulista",
+    "segmentos": 433,
+    "extensao_km": 791.532365499818
+  },
+  {
+    "municipio": "Paraibuna",
+    "segmentos": 261,
+    "extensao_km": 373.40634945506
+  },
+  {
+    "municipio": "Paranapanema",
+    "segmentos": 268,
+    "extensao_km": 389.0516600150173
+  },
+  {
+    "municipio": "Paranapuã",
+    "segmentos": 15,
+    "extensao_km": 43.267970337171384
+  },
+  {
+    "municipio": "Parapuã",
+    "segmentos": 103,
+    "extensao_km": 160.19415210461753
+  },
+  {
+    "municipio": "Paraíso",
+    "segmentos": 109,
+    "extensao_km": 138.47704719543344
+  },
+  {
+    "municipio": "Pardinho",
+    "segmentos": 62,
+    "extensao_km": 102.80486720141216
+  },
+  {
+    "municipio": "Pariquera-Açu",
+    "segmentos": 269,
+    "extensao_km": 299.89459038099636
+  },
+  {
+    "municipio": "Parisi",
+    "segmentos": 15,
+    "extensao_km": 45.35008873177034
+  },
+  {
+    "municipio": "Patrocínio Paulista",
+    "segmentos": 230,
+    "extensao_km": 307.47840787592315
+  },
+  {
+    "municipio": "Paulicéia",
+    "segmentos": 84,
+    "extensao_km": 177.2563588904893
+  },
+  {
+    "municipio": "Paulistânia",
+    "segmentos": 42,
+    "extensao_km": 104.4774611870153
+  },
+  {
+    "municipio": "Paulo de Faria",
+    "segmentos": 107,
+    "extensao_km": 165.99822138907373
+  },
+  {
+    "municipio": "Paulínia",
+    "segmentos": 314,
+    "extensao_km": 245.1590937095993
+  },
+  {
+    "municipio": "Pederneiras",
+    "segmentos": 326,
+    "extensao_km": 468.68984879275024
+  },
+  {
+    "municipio": "Pedra Bela",
+    "segmentos": 165,
+    "extensao_km": 148.53911462457881
+  },
+  {
+    "municipio": "Pedranópolis",
+    "segmentos": 39,
+    "extensao_km": 67.00988033940983
+  },
+  {
+    "municipio": "Pedregulho",
+    "segmentos": 1952,
+    "extensao_km": 1335.1369490114455
+  },
+  {
+    "municipio": "Pedreira",
+    "segmentos": 78,
+    "extensao_km": 69.76895323217359
+  },
+  {
+    "municipio": "Pedrinhas Paulista",
+    "segmentos": 38,
+    "extensao_km": 43.002399899494044
+  },
+  {
+    "municipio": "Pedro de Toledo",
+    "segmentos": 66,
+    "extensao_km": 109.82193617562575
+  },
+  {
+    "municipio": "Penápolis",
+    "segmentos": 372,
+    "extensao_km": 585.068598004863
+  },
+  {
+    "municipio": "Pereira Barreto",
+    "segmentos": 135,
+    "extensao_km": 246.41888467907967
+  },
+  {
+    "municipio": "Pereiras",
+    "segmentos": 177,
+    "extensao_km": 234.99152318895457
+  },
+  {
+    "municipio": "Peruíbe",
+    "segmentos": 63,
+    "extensao_km": 96.3035208889001
+  },
+  {
+    "municipio": "Piacatu",
+    "segmentos": 53,
+    "extensao_km": 96.43059546710579
+  },
+  {
+    "municipio": "Piedade",
+    "segmentos": 668,
+    "extensao_km": 444.82396261007847
+  },
+  {
+    "municipio": "Pilar do Sul",
+    "segmentos": 245,
+    "extensao_km": 201.73423377238345
+  },
+  {
+    "municipio": "Pindamonhangaba",
+    "segmentos": 317,
+    "extensao_km": 332.46360992065087
+  },
+  {
+    "municipio": "Pindorama",
+    "segmentos": 177,
+    "extensao_km": 269.5122249542612
+  },
+  {
+    "municipio": "Pinhalzinho",
+    "segmentos": 64,
+    "extensao_km": 41.276581515187964
+  },
+  {
+    "municipio": "Piquerobi",
+    "segmentos": 94,
+    "extensao_km": 216.6129064833573
+  },
+  {
+    "municipio": "Piquete",
+    "segmentos": 92,
+    "extensao_km": 130.1401943940042
+  },
+  {
+    "municipio": "Piracaia",
+    "segmentos": 235,
+    "extensao_km": 241.5600251514894
+  },
+  {
+    "municipio": "Piracicaba",
+    "segmentos": 1734,
+    "extensao_km": 1575.3089269643676
+  },
+  {
+    "municipio": "Piraju",
+    "segmentos": 94,
+    "extensao_km": 202.29276926897828
+  },
+  {
+    "municipio": "Pirajuí",
+    "segmentos": 104,
+    "extensao_km": 151.12086132917022
+  },
+  {
+    "municipio": "Pirangi",
+    "segmentos": 104,
+    "extensao_km": 177.99732012886153
+  },
+  {
+    "municipio": "Pirapora do Bom Jesus",
+    "segmentos": 89,
+    "extensao_km": 96.13930036534946
+  },
+  {
+    "municipio": "Pirapozinho",
+    "segmentos": 85,
+    "extensao_km": 168.3132914032661
+  },
+  {
+    "municipio": "Pirassununga",
+    "segmentos": 2341,
+    "extensao_km": 1962.6474003416754
+  },
+  {
+    "municipio": "Piratininga",
+    "segmentos": 126,
+    "extensao_km": 145.62616668176065
+  },
+  {
+    "municipio": "Pitangueiras",
+    "segmentos": 226,
+    "extensao_km": 352.31898038539555
+  },
+  {
+    "municipio": "Planalto",
+    "segmentos": 47,
+    "extensao_km": 109.02776103643171
+  },
+  {
+    "municipio": "Platina",
+    "segmentos": 229,
+    "extensao_km": 360.16730242443197
+  },
+  {
+    "municipio": "Poloni",
+    "segmentos": 26,
+    "extensao_km": 83.52572854206821
+  },
+  {
+    "municipio": "Pompéia",
+    "segmentos": 325,
+    "extensao_km": 367.63815675484966
+  },
+  {
+    "municipio": "Pongaí",
+    "segmentos": 83,
+    "extensao_km": 112.25186656647757
+  },
+  {
+    "municipio": "Pontal",
+    "segmentos": 130,
+    "extensao_km": 228.9383183319607
+  },
+  {
+    "municipio": "Pontalinda",
+    "segmentos": 42,
+    "extensao_km": 72.18039138718598
+  },
+  {
+    "municipio": "Pontes Gestal",
+    "segmentos": 29,
+    "extensao_km": 74.30754851126098
+  },
+  {
+    "municipio": "Populina",
+    "segmentos": 36,
+    "extensao_km": 69.8239068231269
+  },
+  {
+    "municipio": "Porangaba",
+    "segmentos": 152,
+    "extensao_km": 208.58985239312318
+  },
+  {
+    "municipio": "Porto Feliz",
+    "segmentos": 281,
+    "extensao_km": 241.94544372520994
+  },
+  {
+    "municipio": "Porto Ferreira",
+    "segmentos": 328,
+    "extensao_km": 334.4219732600845
+  },
+  {
+    "municipio": "Potim",
+    "segmentos": 33,
+    "extensao_km": 31.144192019843235
+  },
+  {
+    "municipio": "Potirendaba",
+    "segmentos": 167,
+    "extensao_km": 187.41820009233035
+  },
+  {
+    "municipio": "Poá",
+    "segmentos": 1,
+    "extensao_km": 0.4954714661611357
+  },
+  {
+    "municipio": "Pracinha",
+    "segmentos": 5,
+    "extensao_km": 6.547994689399571
+  },
+  {
+    "municipio": "Pradópolis",
+    "segmentos": 82,
+    "extensao_km": 151.46176988522996
+  },
+  {
+    "municipio": "Praia Grande",
+    "segmentos": 13,
+    "extensao_km": 18.108778880223955
+  },
+  {
+    "municipio": "Pratânia",
+    "segmentos": 36,
+    "extensao_km": 45.15965150487959
+  },
+  {
+    "municipio": "Presidente Alves",
+    "segmentos": 33,
+    "extensao_km": 41.70272280350436
+  },
+  {
+    "municipio": "Presidente Bernardes",
+    "segmentos": 293,
+    "extensao_km": 484.9020091072673
+  },
+  {
+    "municipio": "Presidente Epitácio",
+    "segmentos": 184,
+    "extensao_km": 445.22622786293914
+  },
+  {
+    "municipio": "Presidente Prudente",
+    "segmentos": 206,
+    "extensao_km": 155.93633239965868
+  },
+  {
+    "municipio": "Presidente Venceslau",
+    "segmentos": 603,
+    "extensao_km": 906.9281225420257
+  },
+  {
+    "municipio": "Promissão",
+    "segmentos": 216,
+    "extensao_km": 346.7938671127967
+  },
+  {
+    "municipio": "Quadra",
+    "segmentos": 121,
+    "extensao_km": 167.20158430689585
+  },
+  {
+    "municipio": "Quatá",
+    "segmentos": 178,
+    "extensao_km": 292.4557099378093
+  },
+  {
+    "municipio": "Queiroz",
+    "segmentos": 80,
+    "extensao_km": 109.03096048253244
+  },
+  {
+    "municipio": "Queluz",
+    "segmentos": 78,
+    "extensao_km": 127.25966938872952
+  },
+  {
+    "municipio": "Quintana",
+    "segmentos": 100,
+    "extensao_km": 137.28049752342966
+  },
+  {
+    "municipio": "Rafard",
+    "segmentos": 72,
+    "extensao_km": 100.81574650188254
+  },
+  {
+    "municipio": "Rancharia",
+    "segmentos": 191,
+    "extensao_km": 457.9168317028373
+  },
+  {
+    "municipio": "Redenção da Serra",
+    "segmentos": 105,
+    "extensao_km": 204.60941109891047
+  },
+  {
+    "municipio": "Regente Feijó",
+    "segmentos": 146,
+    "extensao_km": 166.85677334410963
+  },
+  {
+    "municipio": "Reginópolis",
+    "segmentos": 49,
+    "extensao_km": 113.46333689942901
+  },
+  {
+    "municipio": "Registro",
+    "segmentos": 427,
+    "extensao_km": 383.79219101807917
+  },
+  {
+    "municipio": "Restinga",
+    "segmentos": 79,
+    "extensao_km": 96.54316031459702
+  },
+  {
+    "municipio": "Ribeira",
+    "segmentos": 14,
+    "extensao_km": 43.737125409028174
+  },
+  {
+    "municipio": "Ribeirão Bonito",
+    "segmentos": 143,
+    "extensao_km": 274.1484246065377
+  },
+  {
+    "municipio": "Ribeirão Branco",
+    "segmentos": 204,
+    "extensao_km": 294.7880009475017
+  },
+  {
+    "municipio": "Ribeirão Corrente",
+    "segmentos": 84,
+    "extensao_km": 115.6156360152589
+  },
+  {
+    "municipio": "Ribeirão Grande",
+    "segmentos": 141,
+    "extensao_km": 173.01718294378503
+  },
+  {
+    "municipio": "Ribeirão Pires",
+    "segmentos": 32,
+    "extensao_km": 19.03290551006138
+  },
+  {
+    "municipio": "Ribeirão Preto",
+    "segmentos": 726,
+    "extensao_km": 782.2305080518067
+  },
+  {
+    "municipio": "Ribeirão do Sul",
+    "segmentos": 72,
+    "extensao_km": 117.9621787089664
+  },
+  {
+    "municipio": "Ribeirão dos Índios",
+    "segmentos": 45,
+    "extensao_km": 62.94878798837588
+  },
+  {
+    "municipio": "Rifaina",
+    "segmentos": 296,
+    "extensao_km": 285.68296395757756
+  },
+  {
+    "municipio": "Rincão",
+    "segmentos": 123,
+    "extensao_km": 238.0103797649627
+  },
+  {
+    "municipio": "Rinópolis",
+    "segmentos": 111,
+    "extensao_km": 171.35284691840207
+  },
+  {
+    "municipio": "Rio Claro",
+    "segmentos": 218,
+    "extensao_km": 243.71941211233116
+  },
+  {
+    "municipio": "Rio Grande da Serra",
+    "segmentos": 9,
+    "extensao_km": 6.269267830226368
+  },
+  {
+    "municipio": "Rio das Pedras",
+    "segmentos": 124,
+    "extensao_km": 184.03507698098406
+  },
+  {
+    "municipio": "Riolândia",
+    "segmentos": 118,
+    "extensao_km": 169.72778137048675
+  },
+  {
+    "municipio": "Riversul",
+    "segmentos": 74,
+    "extensao_km": 149.49296655582629
+  },
+  {
+    "municipio": "Rosana",
+    "segmentos": 129,
+    "extensao_km": 342.52980015020194
+  },
+  {
+    "municipio": "Roseira",
+    "segmentos": 43,
+    "extensao_km": 52.3205873898448
+  },
+  {
+    "municipio": "Rubinéia",
+    "segmentos": 44,
+    "extensao_km": 58.362420370826435
+  },
+  {
+    "municipio": "Rubiácea",
+    "segmentos": 46,
+    "extensao_km": 67.15427374229183
+  },
+  {
+    "municipio": "Sabino",
+    "segmentos": 41,
+    "extensao_km": 77.29683928479771
+  },
+  {
+    "municipio": "Sagres",
+    "segmentos": 20,
+    "extensao_km": 34.6914023518707
+  },
+  {
+    "municipio": "Sales",
+    "segmentos": 109,
+    "extensao_km": 166.11087851824269
+  },
+  {
+    "municipio": "Sales Oliveira",
+    "segmentos": 76,
+    "extensao_km": 139.16739233008497
+  },
+  {
+    "municipio": "Salesópolis",
+    "segmentos": 272,
+    "extensao_km": 274.3215145945161
+  },
+  {
+    "municipio": "Salmourão",
+    "segmentos": 36,
+    "extensao_km": 58.719115700600206
+  },
+  {
+    "municipio": "Saltinho",
+    "segmentos": 65,
+    "extensao_km": 70.79774541698202
+  },
+  {
+    "municipio": "Salto",
+    "segmentos": 37,
+    "extensao_km": 28.13062261454491
+  },
+  {
+    "municipio": "Salto Grande",
+    "segmentos": 94,
+    "extensao_km": 170.4970117177588
+  },
+  {
+    "municipio": "Salto de Pirapora",
+    "segmentos": 106,
+    "extensao_km": 78.28799564550737
+  },
+  {
+    "municipio": "Sandovalina",
+    "segmentos": 99,
+    "extensao_km": 202.04858266310745
+  },
+  {
+    "municipio": "Santa Adélia",
+    "segmentos": 162,
+    "extensao_km": 235.0180552120198
+  },
+  {
+    "municipio": "Santa Albertina",
+    "segmentos": 86,
+    "extensao_km": 127.83912216412024
+  },
+  {
+    "municipio": "Santa Branca",
+    "segmentos": 154,
+    "extensao_km": 204.6956472728471
+  },
+  {
+    "municipio": "Santa Bárbara d'Oeste",
+    "segmentos": 247,
+    "extensao_km": 243.33189864067907
+  },
+  {
+    "municipio": "Santa Clara d'Oeste",
+    "segmentos": 60,
+    "extensao_km": 94.22549830620576
+  },
+  {
+    "municipio": "Santa Cruz da Conceição",
+    "segmentos": 79,
+    "extensao_km": 95.55997159549187
+  },
+  {
+    "municipio": "Santa Cruz da Esperança",
+    "segmentos": 68,
+    "extensao_km": 94.15828316312391
+  },
+  {
+    "municipio": "Santa Cruz das Palmeiras",
+    "segmentos": 161,
+    "extensao_km": 276.4060395431544
+  },
+  {
+    "municipio": "Santa Cruz do Rio Pardo",
+    "segmentos": 380,
+    "extensao_km": 609.2954536603827
+  },
+  {
+    "municipio": "Santa Ernestina",
+    "segmentos": 165,
+    "extensao_km": 275.40619488564596
+  },
+  {
+    "municipio": "Santa Fé do Sul",
+    "segmentos": 52,
+    "extensao_km": 78.01746496691625
+  },
+  {
+    "municipio": "Santa Gertrudes",
+    "segmentos": 55,
+    "extensao_km": 82.80304391523035
+  },
+  {
+    "municipio": "Santa Isabel",
+    "segmentos": 258,
+    "extensao_km": 257.8413871843468
+  },
+  {
+    "municipio": "Santa Lúcia",
+    "segmentos": 77,
+    "extensao_km": 164.72392469272592
+  },
+  {
+    "municipio": "Santa Maria da Serra",
+    "segmentos": 59,
+    "extensao_km": 63.62532468223931
+  },
+  {
+    "municipio": "Santa Mercedes",
+    "segmentos": 43,
+    "extensao_km": 108.59059626970387
+  },
+  {
+    "municipio": "Santa Rita d'Oeste",
+    "segmentos": 53,
+    "extensao_km": 87.75417024622944
+  },
+  {
+    "municipio": "Santa Rita do Passa Quatro",
+    "segmentos": 473,
+    "extensao_km": 671.2323708400043
+  },
+  {
+    "municipio": "Santa Rosa de Viterbo",
+    "segmentos": 178,
+    "extensao_km": 233.2077854141843
+  },
+  {
+    "municipio": "Santa Salete",
+    "segmentos": 36,
+    "extensao_km": 45.36668376976236
+  },
+  {
+    "municipio": "Santana da Ponte Pensa",
+    "segmentos": 42,
+    "extensao_km": 72.05110977976904
+  },
+  {
+    "municipio": "Santana de Parnaíba",
+    "segmentos": 177,
+    "extensao_km": 133.3020735496473
+  },
+  {
+    "municipio": "Santo Anastácio",
+    "segmentos": 219,
+    "extensao_km": 350.7023854343142
+  },
+  {
+    "municipio": "Santo André",
+    "segmentos": 101,
+    "extensao_km": 92.47007193701215
+  },
+  {
+    "municipio": "Santo Antônio da Alegria",
+    "segmentos": 147,
+    "extensao_km": 231.31359267835902
+  },
+  {
+    "municipio": "Santo Antônio de Posse",
+    "segmentos": 250,
+    "extensao_km": 224.10648351274523
+  },
+  {
+    "municipio": "Santo Antônio do Aracanguá",
+    "segmentos": 282,
+    "extensao_km": 481.23556249496744
+  },
+  {
+    "municipio": "Santo Antônio do Jardim",
+    "segmentos": 91,
+    "extensao_km": 77.45538460227009
+  },
+  {
+    "municipio": "Santo Antônio do Pinhal",
+    "segmentos": 103,
+    "extensao_km": 59.730522527225034
+  },
+  {
+    "municipio": "Santo Expedito",
+    "segmentos": 36,
+    "extensao_km": 46.69425593201022
+  },
+  {
+    "municipio": "Santos",
+    "segmentos": 52,
+    "extensao_km": 61.20698142198002
+  },
+  {
+    "municipio": "Santópolis do Aguapeí",
+    "segmentos": 22,
+    "extensao_km": 42.23869167698796
+  },
+  {
+    "municipio": "Sarapuí",
+    "segmentos": 128,
+    "extensao_km": 140.26365993866372
+  },
+  {
+    "municipio": "Sarutaiá",
+    "segmentos": 24,
+    "extensao_km": 60.24918659436826
+  },
+  {
+    "municipio": "Sebastianópolis do Sul",
+    "segmentos": 61,
+    "extensao_km": 81.59699227837217
+  },
+  {
+    "municipio": "Serra Azul",
+    "segmentos": 73,
+    "extensao_km": 106.98040676395881
+  },
+  {
+    "municipio": "Serra Negra",
+    "segmentos": 317,
+    "extensao_km": 266.4394810736781
+  },
+  {
+    "municipio": "Serrana",
+    "segmentos": 52,
+    "extensao_km": 77.11993964920721
+  },
+  {
+    "municipio": "Sertãozinho",
+    "segmentos": 392,
+    "extensao_km": 486.5404681141063
+  },
+  {
+    "municipio": "Sete Barras",
+    "segmentos": 375,
+    "extensao_km": 435.03250674656806
+  },
+  {
+    "municipio": "Severínia",
+    "segmentos": 333,
+    "extensao_km": 300.90291689507416
+  },
+  {
+    "municipio": "Silveiras",
+    "segmentos": 142,
+    "extensao_km": 237.63027874114366
+  },
+  {
+    "municipio": "Socorro",
+    "segmentos": 515,
+    "extensao_km": 446.5621175151437
+  },
+  {
+    "municipio": "Sorocaba",
+    "segmentos": 265,
+    "extensao_km": 219.44566688810306
+  },
+  {
+    "municipio": "Sud Mennucci",
+    "segmentos": 68,
+    "extensao_km": 108.12821728470722
+  },
+  {
+    "municipio": "Sumaré",
+    "segmentos": 204,
+    "extensao_km": 166.10245616673373
+  },
+  {
+    "municipio": "Suzano",
+    "segmentos": 168,
+    "extensao_km": 114.20988060340474
+  },
+  {
+    "municipio": "Suzanápolis",
+    "segmentos": 28,
+    "extensao_km": 43.83851749004148
+  },
+  {
+    "municipio": "São Bento do Sapucaí",
+    "segmentos": 109,
+    "extensao_km": 103.48574826085535
+  },
+  {
+    "municipio": "São Bernardo do Campo",
+    "segmentos": 183,
+    "extensao_km": 157.90464602621884
+  },
+  {
+    "municipio": "São Caetano do Sul",
+    "segmentos": 2,
+    "extensao_km": 0.7273180360049533
+  },
+  {
+    "municipio": "São Carlos",
+    "segmentos": 1195,
+    "extensao_km": 1336.900268352678
+  },
+  {
+    "municipio": "São Francisco",
+    "segmentos": 40,
+    "extensao_km": 78.00252190134884
+  },
+  {
+    "municipio": "São Joaquim da Barra",
+    "segmentos": 1639,
+    "extensao_km": 1952.0874337638313
+  },
+  {
+    "municipio": "São José da Bela Vista",
+    "segmentos": 136,
+    "extensao_km": 201.01018159775174
+  },
+  {
+    "municipio": "São José do Barreiro",
+    "segmentos": 140,
+    "extensao_km": 278.0779754244283
+  },
+  {
+    "municipio": "São José do Rio Pardo",
+    "segmentos": 195,
+    "extensao_km": 207.29104803487164
+  },
+  {
+    "municipio": "São José do Rio Preto",
+    "segmentos": 254,
+    "extensao_km": 196.19236499793766
+  },
+  {
+    "municipio": "São José dos Campos",
+    "segmentos": 627,
+    "extensao_km": 621.514399774802
+  },
+  {
+    "municipio": "São João da Boa Vista",
+    "segmentos": 265,
+    "extensao_km": 291.75239882655734
+  },
+  {
+    "municipio": "São João das Duas Pontes",
+    "segmentos": 22,
+    "extensao_km": 21.783339146444092
+  },
+  {
+    "municipio": "São João de Iracema",
+    "segmentos": 39,
+    "extensao_km": 92.96796275970996
+  },
+  {
+    "municipio": "São João do Pau d'Alho",
+    "segmentos": 20,
+    "extensao_km": 62.1620207883458
+  },
+  {
+    "municipio": "São Lourenço da Serra",
+    "segmentos": 108,
+    "extensao_km": 96.29775602483389
+  },
+  {
+    "municipio": "São Luiz do Paraitinga",
+    "segmentos": 271,
+    "extensao_km": 341.26840311817324
+  },
+  {
+    "municipio": "São Manuel",
+    "segmentos": 219,
+    "extensao_km": 332.3600783816315
+  },
+  {
+    "municipio": "São Miguel Arcanjo",
+    "segmentos": 425,
+    "extensao_km": 388.8079377591263
+  },
+  {
+    "municipio": "São Paulo",
+    "segmentos": 595,
+    "extensao_km": 433.19207144821036
+  },
+  {
+    "municipio": "São Pedro",
+    "segmentos": 287,
+    "extensao_km": 303.7205031636649
+  },
+  {
+    "municipio": "São Pedro do Turvo",
+    "segmentos": 196,
+    "extensao_km": 326.65455907865305
+  },
+  {
+    "municipio": "São Roque",
+    "segmentos": 332,
+    "extensao_km": 210.4292132815228
+  },
+  {
+    "municipio": "São Sebastião",
+    "segmentos": 29,
+    "extensao_km": 58.14744846669218
+  },
+  {
+    "municipio": "São Sebastião da Grama",
+    "segmentos": 176,
+    "extensao_km": 272.2308659314695
+  },
+  {
+    "municipio": "São Simão",
+    "segmentos": 163,
+    "extensao_km": 365.56842726346497
+  },
+  {
+    "municipio": "São Vicente",
+    "segmentos": 18,
+    "extensao_km": 24.397101593699283
+  },
+  {
+    "municipio": "Tabapuã",
+    "segmentos": 168,
+    "extensao_km": 226.77832514344135
+  },
+  {
+    "municipio": "Tabatinga",
+    "segmentos": 216,
+    "extensao_km": 332.07107864534566
+  },
+  {
+    "municipio": "Taboão da Serra",
+    "segmentos": 5,
+    "extensao_km": 3.3154737548980027
+  },
+  {
+    "municipio": "Taciba",
+    "segmentos": 152,
+    "extensao_km": 283.06841813704483
+  },
+  {
+    "municipio": "Taguaí",
+    "segmentos": 49,
+    "extensao_km": 87.02153806395948
+  },
+  {
+    "municipio": "Taiaçu",
+    "segmentos": 47,
+    "extensao_km": 63.93361542029113
+  },
+  {
+    "municipio": "Taiúva",
+    "segmentos": 51,
+    "extensao_km": 95.20240375443574
+  },
+  {
+    "municipio": "Tambaú",
+    "segmentos": 154,
+    "extensao_km": 223.02469331699578
+  },
+  {
+    "municipio": "Tanabi",
+    "segmentos": 358,
+    "extensao_km": 572.249252603844
+  },
+  {
+    "municipio": "Tapiratiba",
+    "segmentos": 105,
+    "extensao_km": 156.1457034257001
+  },
+  {
+    "municipio": "Tapiraí",
+    "segmentos": 45,
+    "extensao_km": 52.64850582851342
+  },
+  {
+    "municipio": "Taquaral",
+    "segmentos": 9,
+    "extensao_km": 15.120822691119072
+  },
+  {
+    "municipio": "Taquaritinga",
+    "segmentos": 375,
+    "extensao_km": 524.5815346391078
+  },
+  {
+    "municipio": "Taquarituba",
+    "segmentos": 120,
+    "extensao_km": 190.45243094300366
+  },
+  {
+    "municipio": "Taquarivaí",
+    "segmentos": 72,
+    "extensao_km": 99.42385864364154
+  },
+  {
+    "municipio": "Tarabai",
+    "segmentos": 24,
+    "extensao_km": 40.489356279483225
+  },
+  {
+    "municipio": "Tarumã",
+    "segmentos": 203,
+    "extensao_km": 361.90104314417056
+  },
+  {
+    "municipio": "Tatuí",
+    "segmentos": 278,
+    "extensao_km": 300.0228914743799
+  },
+  {
+    "municipio": "Taubaté",
+    "segmentos": 275,
+    "extensao_km": 279.2029175169055
+  },
+  {
+    "municipio": "Tejupá",
+    "segmentos": 101,
+    "extensao_km": 173.20883015968263
+  },
+  {
+    "municipio": "Teodoro Sampaio",
+    "segmentos": 246,
+    "extensao_km": 538.993293922599
+  },
+  {
+    "municipio": "Terra Roxa",
+    "segmentos": 58,
+    "extensao_km": 111.02591348952494
+  },
+  {
+    "municipio": "Tietê",
+    "segmentos": 226,
+    "extensao_km": 277.2345040433849
+  },
+  {
+    "municipio": "Timburi",
+    "segmentos": 26,
+    "extensao_km": 44.377825461525646
+  },
+  {
+    "municipio": "Torre de Pedra",
+    "segmentos": 42,
+    "extensao_km": 58.045407878271696
+  },
+  {
+    "municipio": "Torrinha",
+    "segmentos": 188,
+    "extensao_km": 240.0738873259306
+  },
+  {
+    "municipio": "Trabiju",
+    "segmentos": 85,
+    "extensao_km": 91.33781319387907
+  },
+  {
+    "municipio": "Tremembé",
+    "segmentos": 138,
+    "extensao_km": 154.93171336052666
+  },
+  {
+    "municipio": "Três Fronteiras",
+    "segmentos": 57,
+    "extensao_km": 59.288571748733645
+  },
+  {
+    "municipio": "Tuiuti",
+    "segmentos": 110,
+    "extensao_km": 97.14331430250401
+  },
+  {
+    "municipio": "Tupi Paulista",
+    "segmentos": 77,
+    "extensao_km": 138.40673807847003
+  },
+  {
+    "municipio": "Tupã",
+    "segmentos": 183,
+    "extensao_km": 285.39402391971817
+  },
+  {
+    "municipio": "Turiúba",
+    "segmentos": 70,
+    "extensao_km": 104.50518895653465
+  },
+  {
+    "municipio": "Turmalina",
+    "segmentos": 31,
+    "extensao_km": 55.16685288550565
+  },
+  {
+    "municipio": "Ubarana",
+    "segmentos": 33,
+    "extensao_km": 61.72350007373916
+  },
+  {
+    "municipio": "Ubatuba",
+    "segmentos": 61,
+    "extensao_km": 63.423498684687864
+  },
+  {
+    "municipio": "Ubirajara",
+    "segmentos": 83,
+    "extensao_km": 114.47302219017388
+  },
+  {
+    "municipio": "Uchoa",
+    "segmentos": 95,
+    "extensao_km": 148.42335505578896
+  },
+  {
+    "municipio": "União Paulista",
+    "segmentos": 7,
+    "extensao_km": 25.272765391983725
+  },
+  {
+    "municipio": "Uru",
+    "segmentos": 24,
+    "extensao_km": 45.49215150834401
+  },
+  {
+    "municipio": "Urupês",
+    "segmentos": 149,
+    "extensao_km": 184.03673844741274
+  },
+  {
+    "municipio": "Urânia",
+    "segmentos": 40,
+    "extensao_km": 73.96962244976726
+  },
+  {
+    "municipio": "Valentim Gentil",
+    "segmentos": 6,
+    "extensao_km": 10.410323087035037
+  },
+  {
+    "municipio": "Valinhos",
+    "segmentos": 236,
+    "extensao_km": 136.5693612180111
+  },
+  {
+    "municipio": "Valparaíso",
+    "segmentos": 263,
+    "extensao_km": 459.6042319379268
+  },
+  {
+    "municipio": "Vargem",
+    "segmentos": 197,
+    "extensao_km": 166.2864312581429
+  },
+  {
+    "municipio": "Vargem Grande Paulista",
+    "segmentos": 29,
+    "extensao_km": 17.640502039908508
+  },
+  {
+    "municipio": "Vargem Grande do Sul",
+    "segmentos": 142,
+    "extensao_km": 144.2028756346838
+  },
+  {
+    "municipio": "Vera Cruz",
+    "segmentos": 161,
+    "extensao_km": 113.32166613756621
+  },
+  {
+    "municipio": "Vinhedo",
+    "segmentos": 72,
+    "extensao_km": 45.69274789727228
+  },
+  {
+    "municipio": "Viradouro",
+    "segmentos": 110,
+    "extensao_km": 177.4845801637207
+  },
+  {
+    "municipio": "Vista Alegre do Alto",
+    "segmentos": 63,
+    "extensao_km": 82.55398125706854
+  },
+  {
+    "municipio": "Vitória Brasil",
+    "segmentos": 22,
+    "extensao_km": 49.45700313095632
+  },
+  {
+    "municipio": "Votorantim",
+    "segmentos": 56,
+    "extensao_km": 75.2477951090491
+  },
+  {
+    "municipio": "Votuporanga",
+    "segmentos": 152,
+    "extensao_km": 227.35395137493754
+  },
+  {
+    "municipio": "Várzea Paulista",
+    "segmentos": 32,
+    "extensao_km": 23.045879925398843
+  },
+  {
+    "municipio": "Zacarias",
+    "segmentos": 82,
+    "extensao_km": 113.81851187850758
+  },
+  {
+    "municipio": "Águas da Prata",
+    "segmentos": 82,
+    "extensao_km": 115.53217195413104
+  },
+  {
+    "municipio": "Águas de Lindóia",
+    "segmentos": 94,
+    "extensao_km": 64.41360225141672
+  },
+  {
+    "municipio": "Águas de Santa Bárbara",
+    "segmentos": 123,
+    "extensao_km": 170.8006721773705
+  },
+  {
+    "municipio": "Álvares Florence",
+    "segmentos": 59,
+    "extensao_km": 155.49695364051982
+  },
+  {
+    "municipio": "Álvares Machado",
+    "segmentos": 137,
+    "extensao_km": 182.7178479413741
+  },
+  {
+    "municipio": "Álvaro de Carvalho",
+    "segmentos": 7,
+    "extensao_km": 9.052298964426909
+  },
+  {
+    "municipio": "Óleo",
+    "segmentos": 50,
+    "extensao_km": 82.79453567273346
+  }
+]

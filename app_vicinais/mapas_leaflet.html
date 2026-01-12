@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapas Interativos - Estradas Vicinais SP</title>
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo">🛣️ Estradas Vicinais SP</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="objetivos.html">Objetivos</a></li>
+                <li><a href="dados.html">Dados</a></li>
+                <li><a href="metodologia.html">Metodologia</a></li>
+                <li><a href="resultados.html">Resultados</a></li>
+                <li><a href="conclusao.html">Conclusão</a></li>
+                <li><a href="mapas.html">Mapas</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>Mapas Interativos</h1>
+        <p class="subtitle">Visualização geoespacial das estradas vicinais paulistas</p>
+    </header>
+
+    <div class="container">
+        <!-- MAPA 1: COMPARATIVO DAS 3 BASES -->
+        <section class="question-section">
+            <h2>🗺️ Mapa 1: Comparativo das Três Metodologias</h2>
+            <p class="question-subtitle">
+                Visualização interativa com as três bases de vicinais sobrepostas
+            </p>
+
+            <div class="alert alert-info">
+                <strong>💡 Controle de Camadas:</strong> Use o controle no canto superior direito 
+                para ativar/desativar cada metodologia e comparar as diferentes abordagens.
+                <br><br>
+                <strong>Legenda:</strong>
+                <ul style="margin-top: 0.5rem;">
+                    <li><span style="color: #2196F3;">🔵 Base 1 (Azul)</span> - Original: 125.944 vicinais | 5 filtros</li>
+                    <li><span style="color: #FF9800;">🟠 Base 2 (Laranja)</span> - Simples: 379.742 vicinais | 1 filtro</li>
+                    <li><span style="color: #4CAF50;">🟢 Base 3 (Verde)</span> - Filtrada: 168.667 vicinais | 3 filtros ✅</li>
+                </ul>
+            </div>
+
+            <div class="map-container">
+                <iframe src="mapas/mapa_leaflet_comparativo.html"></iframe>
+            </div>
+            <a href="mapas/mapa_leaflet_comparativo.html" target="_blank" class="map-link">
+                🔍 Abrir mapa comparativo em tela cheia
+            </a>
+
+            <div class="stats-summary" style="grid-template-columns: repeat(3, 1fr);">
+                <div class="stat-item">
+                    <div class="stat-value" style="color: #2196F3;">125.944</div>
+                    <div class="stat-text">Base 1 (166 km)</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" style="color: #FF9800;">379.742</div>
+                    <div class="stat-text">Base 2 (334 km)</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" style="color: #4CAF50;">168.667</div>
+                    <div class="stat-text">Base 3 ✅ (213 km)</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MAPA 2: BASE 3 COMPLETA -->
+        <section class="question-section">
+            <h2>✅ Mapa 2: Base 3 - Metodologia Recomendada</h2>
+            <p class="question-subtitle">
+                168.667 vicinais | 213.165 km | 3 filtros otimizados
+            </p>
+
+            <div class="tip">
+                <h4>🎯 Por que a Base 3 é recomendada?</h4>
+                <p>
+                    A Base 3 oferece o melhor equilíbrio entre <strong>qualidade</strong> e <strong>abrangência</strong>:
+                </p>
+                <ul>
+                    <li>✅ Elimina 55,6% de contaminação da Base 2 (vias urbanas/pedestres)</li>
+                    <li>✅ 34% mais abrangente que a Base 1</li>
+                    <li>✅ Processamento rápido com GeoPandas</li>
+                    <li>✅ Apenas tipos highway verdadeiramente vicinais</li>
+                </ul>
+            </div>
+
+            <div class="map-container">
+                <iframe src="mapas/mapa_leaflet_base3.html"></iframe>
+            </div>
+            <a href="mapas/mapa_leaflet_base3.html" target="_blank" class="map-link">
+                🔍 Abrir mapa em tela cheia
+            </a>
+
+            <div class="stats-summary" style="grid-template-columns: repeat(4, 1fr);">
+                <div class="stat-item">
+                    <div class="stat-value">168.667</div>
+                    <div class="stat-text">segmentos</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">213.165</div>
+                    <div class="stat-text">km totais</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">644</div>
+                    <div class="stat-text">municípios</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">99,8%</div>
+                    <div class="stat-text">cobertura SP</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- OBSERVAÇÕES TÉCNICAS -->
+        <section class="question-section">
+            <h2>⚙️ Observações Técnicas</h2>
+            
+            <div class="alert alert-warning">
+                <strong>📦 Formato dos Dados:</strong><br>
+                Os mapas utilizam arquivos <strong>GeoJSON</strong> sem simplificação geométrica, 
+                garantindo a precisão máxima dos dados. Devido ao tamanho dos arquivos (124-284 MB), 
+                o carregamento inicial pode levar alguns segundos dependendo da conexão.
+            </div>
+
+            <div class="tip">
+                <h4>💻 Para uso local:</h4>
+                <p>Para gerar os mapas localmente com todos os dados:</p>
+                <ol>
+                    <li>Execute: <code>python scripts/exportar_geojson.py</code></li>
+                    <li>Abra: <code>app_vicinais/mapas/mapa_leaflet_comparativo.html</code></li>
+                    <li>Os GeoJSONs estarão em: <code>app_vicinais/data/geojson/</code></li>
+                </ol>
+            </div>
+
+            <div class="features-grid" style="grid-template-columns: repeat(2, 1fr);">
+                <div class="feature-card">
+                    <div class="icon">🗺️</div>
+                    <h3>Tecnologia</h3>
+                    <p>Mapas Leaflet com tiles OpenStreetMap e GeoJSON dinâmico</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">📊</div>
+                    <h3>Dados</h3>
+                    <p>GeoJSON nativo sem simplificação para máxima precisão</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">⚡</div>
+                    <h3>Performance</h3>
+                    <p>Carregamento assíncrono com indicador de progresso</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">🎨</div>
+                    <h3>Interatividade</h3>
+                    <p>Zoom, pan, popups e controle de camadas</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="nav-buttons">
+            <a href="conclusao.html">← Conclusão</a>
+            <a href="index.html">Início →</a>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p><strong>Estradas Vicinais SP</strong> — Uma análise exploratória</p>
+            <p>Dados: OpenStreetMap, DER-SP, IBGE | Mapas: Leaflet + GeoJSON</p>
+            <p style="margin-top: 1rem; font-size: 0.9rem;">🗺️ Seção 07 - Mapas Interativos</p>
+        </div>
+    </footer>
+</body>
+</html>

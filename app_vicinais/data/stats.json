@@ -1,0 +1,151 @@
+{
+  "total_vicinais": 168667,
+  "extensao_total_km": 213164.85001469846,
+  "extensao_media_km": 1.263820723761604,
+  "municipios_total": 644,
+  "tipo_osm": [
+    {
+      "tipo_osm": "road",
+      "osm_id": 2,
+      "comprimento_m": 588.5807719425407
+    },
+    {
+      "tipo_osm": "track",
+      "osm_id": 54366,
+      "comprimento_m": 54703647.500422314
+    },
+    {
+      "tipo_osm": "unclassified",
+      "osm_id": 114299,
+      "comprimento_m": 158460613.9335042
+    }
+  ],
+  "top_municipios": [
+    {
+      "municipio": "Boa Esperança do Sul",
+      "segmentos": 2308,
+      "extensao_km": 2641.1557327806436
+    },
+    {
+      "municipio": "Ipuã",
+      "segmentos": 2296,
+      "extensao_km": 2512.626583431397
+    },
+    {
+      "municipio": "Pirassununga",
+      "segmentos": 2341,
+      "extensao_km": 1962.6474003416754
+    },
+    {
+      "municipio": "São Joaquim da Barra",
+      "segmentos": 1639,
+      "extensao_km": 1952.0874337638313
+    },
+    {
+      "municipio": "Araraquara",
+      "segmentos": 1231,
+      "extensao_km": 1861.8345463074465
+    },
+    {
+      "municipio": "Capão Bonito",
+      "segmentos": 2280,
+      "extensao_km": 1734.9513987758448
+    },
+    {
+      "municipio": "Piracicaba",
+      "segmentos": 1734,
+      "extensao_km": 1575.3089269643676
+    },
+    {
+      "municipio": "Catanduva",
+      "segmentos": 1638,
+      "extensao_km": 1541.7602604811252
+    },
+    {
+      "municipio": "Ituverava",
+      "segmentos": 1186,
+      "extensao_km": 1366.3696453269038
+    },
+    {
+      "municipio": "Buri",
+      "segmentos": 1325,
+      "extensao_km": 1347.8350517446704
+    },
+    {
+      "municipio": "São Carlos",
+      "segmentos": 1195,
+      "extensao_km": 1336.900268352678
+    },
+    {
+      "municipio": "Pedregulho",
+      "segmentos": 1952,
+      "extensao_km": 1335.1369490114455
+    },
+    {
+      "municipio": "Barretos",
+      "segmentos": 957,
+      "extensao_km": 1279.5398563350825
+    },
+    {
+      "municipio": "Assis",
+      "segmentos": 1274,
+      "extensao_km": 1277.1387716565398
+    },
+    {
+      "municipio": "Bariri",
+      "segmentos": 1038,
+      "extensao_km": 1071.2376843563488
+    },
+    {
+      "municipio": "Itaí",
+      "segmentos": 798,
+      "extensao_km": 1045.022220323654
+    },
+    {
+      "municipio": "Itápolis",
+      "segmentos": 847,
+      "extensao_km": 946.4049616095184
+    },
+    {
+      "municipio": "Presidente Venceslau",
+      "segmentos": 603,
+      "extensao_km": 906.9281225420257
+    },
+    {
+      "municipio": "Campinas",
+      "segmentos": 1316,
+      "extensao_km": 897.5863521678114
+    },
+    {
+      "municipio": "Descalvado",
+      "segmentos": 565,
+      "extensao_km": 875.1801165306625
+    }
+  ],
+  "faixas_extensao": [
+    {
+      "label": "0-100 km",
+      "count": 203
+    },
+    {
+      "label": "100-200 km",
+      "count": 186
+    },
+    {
+      "label": "200-300 km",
+      "count": 110
+    },
+    {
+      "label": "300-500 km",
+      "count": 89
+    },
+    {
+      "label": "500-1000 km",
+      "count": 40
+    },
+    {
+      "label": "> 1000 km",
+      "count": 16
+    }
+  ]
+}
